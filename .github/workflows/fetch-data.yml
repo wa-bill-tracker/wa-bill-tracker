@@ -96,6 +96,9 @@ jobs:
           for attempt in 1 2 3; do
             git pull --rebase && git push && exit 0
             echo "Publish attempt $attempt failed; retrying"
+            # A conflicted rebase leaves the repo mid-rebase; clear it so the
+            # next attempt starts clean. Tolerate "no rebase in progress".
+            git rebase --abort 2>/dev/null || true
             sleep $((attempt * 5))
           done
           echo "Could not publish after 3 attempts"

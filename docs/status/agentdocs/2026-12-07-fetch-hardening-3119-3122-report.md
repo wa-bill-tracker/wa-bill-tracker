@@ -31,3 +31,15 @@ Before: 207 passed, 0 failed, 12 skipped. After: 218 passed, 0 failed, 12 skippe
   per the acceptance criteria.
 - Environment note: `python3` intermittently resolved to a pytest-less 3.15 right after a Python heredoc in the
   shell; a retry resolved to the Homebrew interpreter with pytest. Not a repo issue.
+
+## Follow-up: abort failed rebase between publish retries (ADO #3122)
+
+Source: finding 3 in the qtest verify report; owner approved 2026-12-07.
+- `.github/workflows/fetch-data.yml`: after a failed attempt in the publish loop, runs
+  `git rebase --abort 2>/dev/null || true` before the sleep, so attempts 2 and 3 do not start mid-rebase.
+  The abort is tolerant (no rebase in progress is not an error under `bash -e`). Loop, 3 attempts,
+  final `exit 1`, commit-before-pull and commit message unchanged.
+- Test added first (red, then green): `test_failed_rebase_aborted_between_retries` in
+  `tests/test_fetch_hardening_3119_3122.py`. qtest's tests were not edited.
+- Counts: before 233 passed, 12 skipped; after 234 passed, 12 skipped (bare `pytest -q`).
+- Lint: `actionlint` clean (exit 0); `shellcheck` clean on the extracted step run under `set -e` (exit 0).

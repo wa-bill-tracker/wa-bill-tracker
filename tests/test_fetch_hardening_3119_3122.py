@@ -138,6 +138,16 @@ class TestWorkflowConcurrency(unittest.TestCase):
         self.assertLess(rebase, publish.start())
         self.assertRegex(self.text, r"for attempt in 1 2 3")
 
+    def test_failed_rebase_aborted_between_retries(self):
+        loop = re.search(r"for attempt in 1 2 3; do\n(.*?)\n\s*done", self.text, re.S)
+        self.assertIsNotNone(loop, "retry loop missing")
+        body = loop.group(1)
+        pull = body.find("git pull --rebase")
+        abort = re.search(r"git rebase --abort[^\n]*\|\|\s*true", body)
+        self.assertIsNotNone(abort, "tolerant rebase abort missing in loop")
+        self.assertLess(pull, abort.start())
+        self.assertLess(abort.start(), body.find("sleep"))
+
     def test_commit_message_and_triggers_kept(self):
         self.assertIn("Update bill data - $(date -u +'%Y-%m-%d %H:%M:%S UTC')", self.text)
         self.assertIn("cron: '0 14,2 * * *'", self.text)
