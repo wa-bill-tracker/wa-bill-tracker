@@ -20,6 +20,12 @@ on:
 permissions:
   contents: write
 
+# Serialize runs so scheduled and manual fetches cannot collide on the data
+# commit. Never cancel a running fetch mid-commit (ADO #3122).
+concurrency:
+  group: fetch-data
+  cancel-in-progress: false
+
 jobs:
   fetch-bills:
     name: Fetch Legislative Bills
@@ -86,4 +92,11 @@ jobs:
           git config user.email "actions@github.com"
           git add data/
           git diff --staged --quiet || git commit -m "Update bill data - $(date -u +'%Y-%m-%d %H:%M:%S UTC')"
-          git push
+          # Rebase onto any newer remote commits, retrying up to 3 times
+          for attempt in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            echo "Publish attempt $attempt failed; retrying"
+            sleep $((attempt * 5))
+          done
+          echo "Could not publish after 3 attempts"
+          exit 1

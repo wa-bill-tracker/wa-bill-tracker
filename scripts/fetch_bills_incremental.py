@@ -54,6 +54,9 @@ TERMINAL_STATUSES = {"enacted", "vetoed", "failed", "partial_veto"}
 # Maximum bills to re-fetch per incremental run
 MAX_INCREMENTAL_BATCH = 400
 
+# Abort the run after this many failed API calls in a row (ADO #3120)
+MAX_CONSECUTIVE_ERRORS = 50
+
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s - %(levelname)s - %(message)s",
@@ -118,7 +121,7 @@ def find_new_bill_numbers(manifest: dict) -> list:
     # Also check previous year, but only within the same biennium. A new
     # biennium has no carryovers, and the prior year's roster would be
     # looked up under the wrong biennium and fail (ADO #3073).
-    prior_biennium = SESSION.get("priorSession", {}).get("biennium")
+    prior_biennium = (SESSION.get("priorSession") or {}).get("biennium")
     if prior_biennium == BIENNIUM:
         prev_year = YEAR - 1
         prev_bills = get_legislation_list_by_year(prev_year)
@@ -259,7 +262,7 @@ def run_incremental():
     logger.info("=" * 60)
 
     updated_bills = {}
-    errors = 0
+    consecutive_errors = 0
 
     # --- Tier 1: New bills ---
     new_numbers = find_new_bill_numbers(manifest)
@@ -277,9 +280,10 @@ def run_incremental():
                 agency = prefix
             bill = build_bill_dict(details, agency)
             updated_bills[bill["id"]] = bill
+            consecutive_errors = 0
         else:
-            errors += 1
-            if errors > 50:
+            consecutive_errors += 1
+            if consecutive_errors > MAX_CONSECUTIVE_ERRORS:
                 logger.error("Too many consecutive errors — aborting")
                 create_sync_log(len(existing_bills), "error: too many API failures")
                 # Nonzero exit so the workflow fails instead of staying green
@@ -297,11 +301,14 @@ def run_incremental():
     for bill_id in stale_ids:
         bill = fetch_bill_by_id(bill_id)
         if bill is None:
-            errors += 1
-            if errors > 50:
-                logger.error("Too many errors — aborting stale refresh")
-                break
+            consecutive_errors += 1
+            if consecutive_errors > MAX_CONSECUTIVE_ERRORS:
+                logger.error("Too many consecutive errors in stale refresh — aborting")
+                create_sync_log(len(existing_bills), "error: too many API failures (stale refresh)")
+                # Same as Tier 1: do not save, fail the workflow (ADO #3119)
+                sys.exit(1)
             continue
+        consecutive_errors = 0
 
         # Check if content actually changed
         new_hash = compute_content_hash(
