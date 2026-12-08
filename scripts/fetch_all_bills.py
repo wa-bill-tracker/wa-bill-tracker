@@ -1183,8 +1183,30 @@ def generate_manifest(bills: List[Dict]):
     logger.info(f"Manifest saved to {manifest_file} ({len(manifest['bills'])} bills)")
 
 
+def _read_sync_log_entries(log_file: Path) -> List[Dict]:
+    """Return existing sync log entries from any supported on-disk format.
+
+    Accepts a bare list of entries or {"logs": [...]}. Anything else
+    (missing file, invalid JSON, unexpected shape) yields an empty list.
+    """
+    try:
+        with open(log_file, 'r') as f:
+            data = json.load(f)
+    except (OSError, ValueError):
+        return []
+    if isinstance(data, dict):
+        data = data.get('logs', [])
+    if not isinstance(data, list):
+        return []
+    return [entry for entry in data if isinstance(entry, dict)]
+
+
 def create_sync_log(bills_count: int, status: str = "success"):
-    """Create sync log entry"""
+    """Prepend a sync log entry, always writing {"logs": [...]} (max 100).
+
+    Never raises: the log is bookkeeping, and a failure here must not turn a
+    successful fetch into a failed run or hide the error being reported.
+    """
     log = {
         "timestamp": datetime.now().isoformat(),
         "status": status,
@@ -1192,25 +1214,15 @@ def create_sync_log(bills_count: int, status: str = "success"):
         "biennium": BIENNIUM,
         "year": YEAR
     }
-    
-    log_file = DATA_DIR / "sync-log.json"
-    
-    logs = []
-    if log_file.exists():
-        try:
-            with open(log_file, 'r') as f:
-                data = json.load(f)
-                logs = data.get('logs', [])
-        except (json.JSONDecodeError, IOError):
-            pass
-    
-    logs.insert(0, log)
-    logs = logs[:100]  # Keep last 100 entries
-    
-    with open(log_file, 'w') as f:
-        json.dump({"logs": logs}, f, indent=2)
-    
-    logger.info(f"Sync log updated: {status} - {bills_count} bills")
+
+    try:
+        log_file = DATA_DIR / "sync-log.json"
+        logs = [log] + _read_sync_log_entries(log_file)
+        with open(log_file, 'w') as f:
+            json.dump({"logs": logs[:100]}, f, indent=2)
+        logger.info(f"Sync log updated: {status} - {bills_count} bills")
+    except Exception as e:
+        logger.warning(f"Could not update sync log: {e}")
 
 
 def main():
