@@ -214,3 +214,64 @@ test.describe('Guest panel never covers page content', () => {
     }
   });
 });
+
+// ---------------------------------------------------------------- panel controls
+test.describe('Tracker panel controls', () => {
+  test('notes toggle has a descriptive name, aria-expanded and aria-controls', async ({ page }) => {
+    await page.goto('/');
+    await appReady(page);
+    const btn = page.locator('#expandBtn');
+    await expect(btn).toHaveAccessibleName(/saved notes/i);
+    await expect(btn).toHaveAttribute('aria-expanded', 'false');
+    await expect(btn).toHaveAttribute('aria-controls', 'userNotesSection');
+    await expect(page.locator('#expandBtn [aria-hidden="true"]')).toHaveCount(1);
+    await expect(page.locator('#userNotesSection')).toBeHidden();
+    await btn.focus();
+    await page.keyboard.press('Enter');
+    await expect(btn).toHaveAttribute('aria-expanded', 'true');
+    await expect(btn).toHaveAccessibleName(/hide saved notes/i);
+    await expect(page.locator('#userNotesSection')).toBeVisible();
+    const box = await btn.boundingBox();
+    expect(box.width).toBeGreaterThanOrEqual(24);
+    expect(box.height).toBeGreaterThanOrEqual(24);
+  });
+
+  test('notes toggle is hidden and not focusable while the panel is collapsed', async ({ page }) => {
+    await page.goto('/');
+    await appReady(page);
+    await page.locator('#userAvatar').click();
+    await expect(page.locator('#userPanel')).toHaveClass(/panel-collapsed/);
+    await expect(page.locator('#expandBtn')).toBeHidden();
+    await expect(page.locator('#userNotesSection')).toBeHidden();
+    await page.locator('#userAvatar').click();
+    await expect(page.locator('#expandBtn')).toBeVisible();
+  });
+
+  test('skip link is early in tab order, visible on focus, and moves focus to the panel', async ({ page }) => {
+    await page.goto('/');
+    await appReady(page);
+    const link = page.getByRole('link', { name: /my tracker/i });
+    // The dismissible banner (when shown) is first; the skip link is next.
+    for (let i = 0; i < 2 && !(await link.evaluate((el) => el === document.activeElement)); i++) {
+      await page.keyboard.press('Tab');
+    }
+    await expect(link).toBeFocused();
+    const box = await link.boundingBox();
+    expect(box.width).toBeGreaterThan(24);
+    expect(box.x).toBeGreaterThanOrEqual(0);
+    expect(box.y).toBeGreaterThanOrEqual(0);
+    await page.keyboard.press('Enter');
+    await expect(page.locator('#userPanel')).toBeFocused();
+    await expect(page.locator('#userPanel')).toBeInViewport();
+  });
+
+  test('skip link expands a collapsed panel before focusing it', async ({ page }) => {
+    await page.goto('/');
+    await appReady(page);
+    await page.locator('#userAvatar').click();
+    await page.getByRole('link', { name: /my tracker/i }).focus();
+    await page.keyboard.press('Enter');
+    await expect(page.locator('#userPanel')).not.toHaveClass(/panel-collapsed/);
+    await expect(page.locator('#userPanel')).toBeFocused();
+  });
+});

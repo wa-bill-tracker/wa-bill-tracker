@@ -1320,6 +1320,15 @@ h1 {
     display: none;
 }
 
+.user-panel.panel-collapsed .expand-btn {
+    display: none;
+}
+
+.user-panel:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+}
+
 .user-panel.panel-collapsed .user-header {
     margin-bottom: 0;
     padding-bottom: 0;
@@ -1376,12 +1385,19 @@ h1 {
 }
 
 .expand-btn {
+    min-width: 24px;
+    min-height: 24px;
     background: none;
     border: none;
     color: var(--text-muted);
     cursor: pointer;
     font-size: 1.25rem;
     transition: transform 0.3s;
+}
+
+.expand-btn:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
 }
 
 .expand-btn:hover {
@@ -2152,4 +2168,24 @@ footer a:hover {
     background: var(--c6s-navy);
     color: var(--c6s-white);
     border-color: var(--status-enacted);
+}
+
+/* Skip link: off-screen until focused, then visible at top left. */
+.skip-link {
+    position: absolute;
+    left: 0.5rem;
+    top: -4rem;
+    z-index: 1000;
+    padding: 0.5rem 1rem;
+    background: var(--c6s-accent-bg);
+    color: #1a181b;
+    font-weight: 600;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.skip-link:focus {
+    top: 0.5rem;
+    outline: 3px solid var(--c6s-white);
+    outline-offset: 2px;
 }
