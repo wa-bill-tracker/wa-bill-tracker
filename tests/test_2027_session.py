@@ -35,13 +35,22 @@ class Test2027SessionRollover(unittest.TestCase):
             "before resetting data/bills.json for the new biennium",
         )
 
-    def test_manifest_reset(self):
+    def test_manifest_consistent_with_bills(self):
+        """When a manifest exists it must be well-formed and describe the
+        same bills as bills.json. Whether it exists is not asserted: the
+        fetch pipeline creates it."""
         manifest_path = PROJECT_ROOT / "data" / "manifest.json"
-        self.assertFalse(
-            manifest_path.exists(),
-            "data/manifest.json should NOT exist -- removed to force a full "
-            "initial fetch for the new biennium",
+        if not manifest_path.exists():
+            self.skipTest("no manifest present")
+        manifest = json.loads(manifest_path.read_text())
+        bills_doc = json.loads((PROJECT_ROOT / "data" / "bills.json").read_text())
+        self.assertIsInstance(manifest.get("bills"), dict)
+        self.assertEqual(bills_doc["biennium"], self.session["biennium"])
+        self.assertEqual(
+            sorted(b["id"] for b in bills_doc["bills"]),
+            sorted(manifest["bills"]),
         )
+        self.assertEqual(manifest["billCount"], len(manifest["bills"]))
 
     def test_no_hardcoded_2026_in_js(self):
         js_dir = PROJECT_ROOT / "js"
