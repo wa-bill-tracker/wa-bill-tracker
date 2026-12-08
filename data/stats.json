@@ -1,1 +1,118 @@
-{}
+{
+  "generated": "2026-12-08T03:43:22.513302",
+  "totalBills": 47,
+  "byStatus": {
+    "prefiled": 47
+  },
+  "byCommittee": {
+    "Unassigned": 47
+  },
+  "byPriority": {
+    "medium": 41,
+    "high": 4,
+    "low": 2
+  },
+  "byTopic": {
+    "General Government": 19,
+    "Tax & Revenue": 2,
+    "Public Safety": 3,
+    "Business": 3,
+    "Healthcare": 1,
+    "Transportation": 1,
+    "Environment": 1,
+    "Social Services": 5,
+    "Education": 7,
+    "Technology": 4,
+    "Housing": 1
+  },
+  "bySponsor": {
+    "(Walsh)": 4,
+    "(Leavitt)": 3,
+    "(Cortes)": 6,
+    "(Abbarno)": 1,
+    "(Engell)": 1,
+    "(Berry)": 2,
+    "(Low)": 2,
+    "(Nobles)": 8,
+    "(Pedersen)": 3,
+    "(Muzzall)": 1,
+    "(Hansen)": 2,
+    "(Christian)": 5,
+    "(Torres)": 3,
+    "(Dufault)": 2,
+    "(Wilson, J.)": 4
+  },
+  "byType": {
+    "HB": 13,
+    "SB": 33,
+    "JR": 1
+  },
+  "byAgency": {
+    "House": 14,
+    "Senate": 33
+  },
+  "recentlyUpdated": 47,
+  "updatedToday": 47,
+  "topSponsors": [
+    [
+      "(Nobles)",
+      8
+    ],
+    [
+      "(Cortes)",
+      6
+    ],
+    [
+      "(Christian)",
+      5
+    ],
+    [
+      "(Walsh)",
+      4
+    ],
+    [
+      "(Wilson, J.)",
+      4
+    ],
+    [
+      "(Leavitt)",
+      3
+    ],
+    [
+      "(Pedersen)",
+      3
+    ],
+    [
+      "(Torres)",
+      3
+    ],
+    [
+      "(Berry)",
+      2
+    ],
+    [
+      "(Low)",
+      2
+    ],
+    [
+      "(Hansen)",
+      2
+    ],
+    [
+      "(Dufault)",
+      2
+    ],
+    [
+      "(Abbarno)",
+      1
+    ],
+    [
+      "(Engell)",
+      1
+    ],
+    [
+      "(Muzzall)",
+      1
+    ]
+  ]
+}

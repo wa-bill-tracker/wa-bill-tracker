@@ -1,1 +1,11 @@
-[]
+{
+  "logs": [
+    {
+      "timestamp": "2026-12-08T03:43:22.514528",
+      "status": "success",
+      "billsCount": 47,
+      "biennium": "2027-28",
+      "year": 2027
+    }
+  ]
+}
