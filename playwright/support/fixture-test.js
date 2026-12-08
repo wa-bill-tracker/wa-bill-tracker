@@ -8,6 +8,8 @@
  * bill cards to interact with run against this fixture instead. The fixture
  * also contains three stale 2025-26 bills (HB9901, SB9902, HB9903) so every
  * spec using it additionally proves they are never rendered.
+ *
+ * `staleTest` instead serves only the archived 2025-26 dataset.
  */
 const base = require('@playwright/test');
 const fs = require('fs');
@@ -29,4 +31,20 @@ const test = base.test.extend({
   },
 });
 
-module.exports = { test, expect: base.expect, BILLS_FIXTURE, STALE_IDS };
+// The archived 2025-26 dataset, byte-for-byte what bills.json held before the
+// 2027-28 biennium started. Serving it in place of bills.json pins specs that
+// are about "only prior-biennium bills are available" to a stable input,
+// regardless of what the fetch job last committed to data/bills.json.
+const STALE_BILLS_PATH = path.join(__dirname, '..', '..', 'data', 'archive', '2026-bills.json');
+const STALE_BILLS_JSON = fs.readFileSync(STALE_BILLS_PATH, 'utf8');
+
+const staleTest = base.test.extend({
+  page: async ({ page }, use) => {
+    await page.route('**/data/bills.json*', (route) =>
+      route.fulfill({ status: 200, contentType: 'application/json', body: STALE_BILLS_JSON })
+    );
+    await use(page);
+  },
+});
+
+module.exports = { test, staleTest, expect: base.expect, BILLS_FIXTURE, STALE_IDS, STALE_BILLS_JSON };

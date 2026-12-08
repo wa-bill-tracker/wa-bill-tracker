@@ -1,17 +1,21 @@
 // @ts-check
-const base = require('@playwright/test');
 const AxeBuilder = require('@axe-core/playwright').default;
-const { test: fixtureTest, expect, BILLS_FIXTURE, STALE_IDS } = require('../support/fixture-test');
+const { test: fixtureTest, staleTest, expect, BILLS_FIXTURE, STALE_IDS } = require('../support/fixture-test');
 
 /**
  * ADO #3118 -- the 2027 views must contain zero 2025-26 bills, and show a
  * prefiling empty state until 2027-28 bills exist.
  *
- * The first describe block runs against the REAL data/bills.json, which still
- * holds the 2025-26 dataset until the first 2027 fetch replaces it.
+ * The first describe block serves the archived 2025-26 dataset in place of
+ * data/bills.json, so it does not depend on what the fetch job last committed.
  */
-const test = base.test;
+const test = staleTest;
 const emptyState = (page) => page.locator('#emptyState');
+
+// The empty-state wording switches from "opens" to "opened" once the prefiling
+// date passes, so the specs that assert the "opens" wording pin the clock to a
+// day before prefiling.
+const BEFORE_PREFILING = new Date('2026-12-01T12:00:00-08:00');
 
 async function appReady(page) {
   await expect(page.locator('#daysLeftLabel')).toHaveText('Days Until Session');
@@ -29,6 +33,7 @@ test.describe('Empty state with stale 2025-26 bills.json', () => {
   });
 
   test('says prefiling opens Monday, December 7, 2026 and the session convenes January 11, 2027', async ({ page }) => {
+    await page.clock.setFixedTime(BEFORE_PREFILING);
     await page.goto('/');
     await appReady(page);
     await expect(emptyState(page)).toBeVisible();
@@ -37,6 +42,7 @@ test.describe('Empty state with stale 2025-26 bills.json', () => {
   });
 
   test('empty-state text is derived from session.json, not hardcoded', async ({ page }) => {
+    await page.clock.setFixedTime(BEFORE_PREFILING);
     await page.route('**/data/session.json*', async (route) => {
       const res = await route.fetch();
       const json = await res.json();

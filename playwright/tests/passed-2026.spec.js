@@ -1,7 +1,7 @@
 // @ts-check
 const base = require('@playwright/test');
 const AxeBuilder = require('@axe-core/playwright').default;
-const { test: fixtureTest, expect } = require('../support/fixture-test');
+const { test: fixtureTest, staleTest, expect } = require('../support/fixture-test');
 
 /**
  * ADO #3118 -- separate "Passed in <prior biennium>" section built from
@@ -101,7 +101,9 @@ test.describe('Passed in <prior biennium> section', () => {
     await expect(page.locator('#archiveCards')).not.toContainText('Never passed');
   });
 
-  test('is not mixed into the current-session view or counts', async ({ page }) => {
+  // Needs a bills.json holding only prior-biennium bills, so it is pinned to the
+  // archived 2025-26 dataset rather than whatever data/bills.json holds today.
+  staleTest('is not mixed into the current-session view or counts', async ({ page }) => {
     const bi = await priorBiennium(page);
     await page.goto(`/#passed-${bi}`);
     await expect(page.locator('#archiveCards > li').first()).toBeVisible();
