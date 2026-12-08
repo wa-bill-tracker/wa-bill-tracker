@@ -30,6 +30,14 @@ export function parseLocalDate(dateStr) {
     return new Date(y, m - 1, d);
 }
 
+// The last day of the session runs through 23:59:59 local time, so the
+// session is still open on its final evening.
+export function endOfLocalDay(dateStr) {
+    const d = parseLocalDate(dateStr);
+    d.setHours(23, 59, 59, 999);
+    return d;
+}
+
 // Application configuration -- populated by loadConfig()
 export let APP_CONFIG = null;
 
@@ -68,8 +76,8 @@ export async function loadConfig() {
         autoSaveInterval: 30000,
         dataRefreshInterval: 3600000,
         githubDataUrl: 'data/bills.json',
-        sessionStart: new Date(session.sessionStart),
-        sessionEnd: new Date(session.sessionEnd),
+        sessionStart: parseLocalDate(session.sessionStart),
+        sessionEnd: endOfLocalDay(session.sessionEnd),
         cutoffDates: (session.cutoffDates || []).map(c => ({
             date: c.date,
             label: c.label,
