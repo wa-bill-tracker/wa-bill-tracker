@@ -126,7 +126,7 @@
             <!-- Controls -->
             <div class="controls">
                 <div class="search-box">
-                    <span class="search-icon">Search</span>
+                    <label class="search-label" for="searchInput">Search</label>
                     <input type="text" class="search-input" id="searchInput" placeholder="Search bills by number, title, or sponsor...">
                 </div>
                 <button type="button" class="filter-btn" id="filterToggle">
@@ -238,9 +238,9 @@
     <div class="user-panel" id="userPanel">
         <div class="user-header">
             <div class="user-info">
-                <div class="user-avatar" id="userAvatar">?</div>
+                <button type="button" class="user-avatar" id="userAvatar" aria-label="Show or hide session tracker details">?</button>
                 <div>
-                    <div class="user-name" id="userName" title="Click to change name">Guest User</div>
+                    <button type="button" class="user-name" id="userName" title="Change name">Guest User</button>
                     <div class="user-role">Session Tracker</div>
                 </div>
             </div>

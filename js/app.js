@@ -422,23 +422,13 @@ function setupEventListeners() {
     if (savedPanelState === '1') {
         panel.classList.add('panel-collapsed');
     }
+    avatar.setAttribute('aria-expanded', String(!panel.classList.contains('panel-collapsed')));
 
     avatar.addEventListener('click', (e) => {
         e.stopPropagation();
-        if (window.innerWidth <= 768) {
-            panel.classList.toggle('mobile-expanded');
-        } else {
-            panel.classList.toggle('panel-collapsed');
-            const isCollapsed = panel.classList.contains('panel-collapsed');
-            CookieManager.set(getStorageKey('panel_collapsed'), isCollapsed ? '1' : '0', 365);
-        }
-    });
-
-    document.addEventListener('click', (e) => {
-        if (window.innerWidth > 768) return;
-        if (!panel.contains(e.target)) {
-            panel.classList.remove('mobile-expanded');
-        }
+        const isCollapsed = panel.classList.toggle('panel-collapsed');
+        avatar.setAttribute('aria-expanded', String(!isCollapsed));
+        CookieManager.set(getStorageKey('panel_collapsed'), isCollapsed ? '1' : '0', 365);
     });
 
     // Stats cards
