@@ -1,69 +1,98 @@
 {
-  "generated": "2026-12-08T13:00:29.515684",
-  "totalBills": 47,
+  "generated": "2026-12-09T00:37:22.480954",
+  "totalBills": 90,
   "byStatus": {
-    "prefiled": 47
+    "prefiled": 90
   },
   "byCommittee": {
-    "Unassigned": 47
+    "Unassigned": 90
   },
   "byPriority": {
-    "medium": 41,
-    "high": 4,
-    "low": 2
+    "medium": 81,
+    "high": 6,
+    "low": 3
   },
   "byTopic": {
-    "General Government": 19,
-    "Tax & Revenue": 2,
-    "Public Safety": 3,
-    "Business": 3,
-    "Healthcare": 1,
+    "Tax & Revenue": 4,
+    "General Government": 38,
+    "Public Safety": 8,
+    "Business": 4,
+    "Healthcare": 5,
     "Transportation": 1,
-    "Environment": 1,
+    "Environment": 2,
+    "Education": 16,
+    "Housing": 3,
     "Social Services": 5,
-    "Education": 7,
-    "Technology": 4,
-    "Housing": 1
+    "Technology": 4
   },
   "bySponsor": {
+    "(Scott, S)": 1,
     "(Walsh)": 4,
-    "(Leavitt)": 3,
-    "(Cortes)": 6,
+    "(Leavitt)": 4,
+    "(Cortes)": 7,
     "(Abbarno)": 1,
     "(Engell)": 1,
     "(Berry)": 2,
-    "(Low)": 2,
-    "(Nobles)": 8,
+    "(Low)": 4,
+    "(Steele)": 1,
+    "(Marshall)": 9,
+    "(Ortiz-Self)": 2,
+    "(Nobles)": 10,
     "(Pedersen)": 3,
-    "(Muzzall)": 1,
+    "(Muzzall)": 2,
     "(Hansen)": 2,
-    "(Christian)": 5,
-    "(Torres)": 3,
+    "(Christian)": 6,
+    "(Torres)": 5,
     "(Dufault)": 2,
-    "(Wilson, J.)": 4
+    "(Wilson, J.)": 4,
+    "(Bateman)": 2,
+    "(Fortunato)": 6,
+    "(Holy)": 2,
+    "(MacEwen)": 1,
+    "(Dhingra)": 1,
+    "(Wilson, C.)": 1,
+    "(Wagoner)": 5,
+    "(Short)": 1,
+    "(Stonier)": 1
   },
   "byType": {
-    "HB": 13,
-    "SB": 33,
-    "JR": 1
+    "HB": 28,
+    "SB": 58,
+    "JR": 4
   },
   "byAgency": {
-    "House": 14,
-    "Senate": 33
+    "House": 31,
+    "Senate": 59
   },
-  "recentlyUpdated": 47,
-  "updatedToday": 47,
+  "recentlyUpdated": 90,
+  "updatedToday": 43,
   "topSponsors": [
     [
       "(Nobles)",
-      8
+      10
+    ],
+    [
+      "(Marshall)",
+      9
     ],
     [
       "(Cortes)",
-      6
+      7
     ],
     [
       "(Christian)",
+      6
+    ],
+    [
+      "(Fortunato)",
+      6
+    ],
+    [
+      "(Torres)",
+      5
+    ],
+    [
+      "(Wagoner)",
       5
     ],
     [
@@ -71,19 +100,19 @@
       4
     ],
     [
+      "(Leavitt)",
+      4
+    ],
+    [
+      "(Low)",
+      4
+    ],
+    [
       "(Wilson, J.)",
       4
     ],
     [
-      "(Leavitt)",
-      3
-    ],
-    [
       "(Pedersen)",
-      3
-    ],
-    [
-      "(Torres)",
       3
     ],
     [
@@ -91,7 +120,11 @@
       2
     ],
     [
-      "(Low)",
+      "(Ortiz-Self)",
+      2
+    ],
+    [
+      "(Muzzall)",
       2
     ],
     [
@@ -103,15 +136,15 @@
       2
     ],
     [
-      "(Abbarno)",
-      1
+      "(Bateman)",
+      2
     ],
     [
-      "(Engell)",
-      1
+      "(Holy)",
+      2
     ],
     [
-      "(Muzzall)",
+      "(Scott, S)",
       1
     ]
   ]
