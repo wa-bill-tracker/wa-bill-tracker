@@ -45,7 +45,7 @@ export function updateUI() {
 // priorSession) so nothing here is tied to a particular year.
 export function buildEmptyState() {
     const longDate = { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' };
-    const plainDate = { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' };
+    const plainDate = { month: 'long', day: 'numeric', year: 'numeric' };
     const year = APP_CONFIG.year;
     const sessionStart = APP_CONFIG.sessionStart.toLocaleDateString('en-US', plainDate);
 

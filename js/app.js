@@ -422,23 +422,25 @@ function setupEventListeners() {
     if (savedPanelState === '1') {
         panel.classList.add('panel-collapsed');
     }
+    avatar.setAttribute('aria-expanded', String(!panel.classList.contains('panel-collapsed')));
+
+    const setPanelCollapsed = (isCollapsed) => {
+        panel.classList.toggle('panel-collapsed', isCollapsed);
+        avatar.setAttribute('aria-expanded', String(!isCollapsed));
+        CookieManager.set(getStorageKey('panel_collapsed'), isCollapsed ? '1' : '0', 365);
+    };
 
     avatar.addEventListener('click', (e) => {
         e.stopPropagation();
-        if (window.innerWidth <= 768) {
-            panel.classList.toggle('mobile-expanded');
-        } else {
-            panel.classList.toggle('panel-collapsed');
-            const isCollapsed = panel.classList.contains('panel-collapsed');
-            CookieManager.set(getStorageKey('panel_collapsed'), isCollapsed ? '1' : '0', 365);
-        }
+        setPanelCollapsed(!panel.classList.contains('panel-collapsed'));
     });
 
-    document.addEventListener('click', (e) => {
-        if (window.innerWidth > 768) return;
-        if (!panel.contains(e.target)) {
-            panel.classList.remove('mobile-expanded');
-        }
+    // Skip link: expand the panel if needed, then move focus (not just scroll).
+    document.getElementById('skipToTracker').addEventListener('click', (e) => {
+        e.preventDefault();
+        if (panel.classList.contains('panel-collapsed')) setPanelCollapsed(false);
+        panel.focus();
+        panel.scrollIntoView({ block: 'start' });
     });
 
     // Stats cards
@@ -577,6 +579,9 @@ function toggleUserPanel() {
     panel.classList.toggle('expanded');
     notesSection.classList.toggle('active');
     expandBtn.classList.toggle('expanded');
+    const open = notesSection.classList.contains('active');
+    expandBtn.setAttribute('aria-expanded', String(open));
+    expandBtn.setAttribute('aria-label', open ? 'Hide saved notes' : 'Show saved notes');
 }
 
 async function refreshData() {

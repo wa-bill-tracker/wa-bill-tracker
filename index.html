@@ -33,8 +33,11 @@
         <button type="button" class="dev-banner-dismiss" id="devBannerDismiss" aria-label="Dismiss site upgrade notice"><span aria-hidden="true">&times;</span></button>
     </section>
 
+
     <!-- Header -->
     <header>
+    <!-- Skip link lives in the header, after the dismissible banner in DOM order, so the banner stays first in tab order. -->
+    <a class="skip-link" id="skipToTracker" href="#userPanel">My tracker (notes and saved bills)</a>
         <div class="header-content">
             <h1 id="siteTitle">WA Legislative Tracker 2027</h1>
             <div class="sync-info">
@@ -126,7 +129,7 @@
             <!-- Controls -->
             <div class="controls">
                 <div class="search-box">
-                    <span class="search-icon">Search</span>
+                    <label class="search-label" for="searchInput">Search</label>
                     <input type="text" class="search-input" id="searchInput" placeholder="Search bills by number, title, or sponsor...">
                 </div>
                 <button type="button" class="filter-btn" id="filterToggle">
@@ -235,16 +238,16 @@
     </div>
 
     <!-- User Panel with Notes -->
-    <div class="user-panel" id="userPanel">
+    <div class="user-panel" id="userPanel" tabindex="-1" role="region" aria-label="My tracker">
         <div class="user-header">
             <div class="user-info">
-                <div class="user-avatar" id="userAvatar">?</div>
+                <button type="button" class="user-avatar" id="userAvatar" aria-label="Show or hide session tracker details">?</button>
                 <div>
-                    <div class="user-name" id="userName" title="Click to change name">Guest User</div>
+                    <button type="button" class="user-name" id="userName" title="Change name">Guest User</button>
                     <div class="user-role">Session Tracker</div>
                 </div>
             </div>
-            <button type="button" class="expand-btn" id="expandBtn">v</button>
+            <button type="button" class="expand-btn" id="expandBtn" aria-expanded="false" aria-controls="userNotesSection" aria-label="Show saved notes"><span aria-hidden="true">v</span></button>
         </div>
         <div class="user-stats">
             <div><span id="userTrackedCount">0</span> bills tracked</div>
