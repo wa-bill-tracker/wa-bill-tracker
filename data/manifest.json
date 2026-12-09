@@ -1,457 +1,457 @@
 {
   "lastFullSync": "2026-12-08T03:43:22.513943",
-  "lastIncrementalSync": "2026-12-09T00:37:22.481685",
+  "lastIncrementalSync": "2026-12-09T14:35:16.771894",
   "billCount": 90,
   "bills": {
     "HB1001": {
       "status": "prefiled",
       "contentHash": "b0aa6532",
-      "lastFetched": "2026-12-09T00:37:02.430579"
+      "lastFetched": "2026-12-09T14:34:45.812310"
     },
     "HB1002": {
       "status": "prefiled",
       "contentHash": "b0aa6532",
-      "lastFetched": "2026-12-09T00:37:02.712781"
+      "lastFetched": "2026-12-09T14:34:46.069949"
     },
     "HB1003": {
       "status": "prefiled",
       "contentHash": "b0aa6532",
-      "lastFetched": "2026-12-09T00:37:02.992735"
+      "lastFetched": "2026-12-09T14:34:46.359436"
     },
     "HB1004": {
       "status": "prefiled",
       "contentHash": "bcdce77a",
-      "lastFetched": "2026-12-09T00:37:03.264402"
+      "lastFetched": "2026-12-09T14:34:46.620938"
     },
     "HB1005": {
       "status": "prefiled",
       "contentHash": "bcdce77a",
-      "lastFetched": "2026-12-09T00:37:03.521918"
+      "lastFetched": "2026-12-09T14:34:46.929796"
     },
     "HB1006": {
       "status": "prefiled",
       "contentHash": "bcdce77a",
-      "lastFetched": "2026-12-09T00:37:03.791152"
+      "lastFetched": "2026-12-09T14:34:47.187749"
     },
     "HB1007": {
       "status": "prefiled",
       "contentHash": "afffc615",
-      "lastFetched": "2026-12-09T00:37:04.061353"
+      "lastFetched": "2026-12-09T14:34:47.455001"
     },
     "HB1008": {
       "status": "prefiled",
       "contentHash": "d861687e",
-      "lastFetched": "2026-12-09T00:37:04.320993"
+      "lastFetched": "2026-12-09T14:34:47.711672"
     },
     "HB1009": {
       "status": "prefiled",
       "contentHash": "37792c0c",
-      "lastFetched": "2026-12-09T00:37:04.601454"
+      "lastFetched": "2026-12-09T14:34:48.004819"
     },
     "HB1010": {
       "status": "prefiled",
       "contentHash": "1e825c38",
-      "lastFetched": "2026-12-09T00:37:04.861500"
+      "lastFetched": "2026-12-09T14:34:48.321639"
     },
     "HB1011": {
       "status": "prefiled",
       "contentHash": "1e825c38",
-      "lastFetched": "2026-12-09T00:37:05.130147"
+      "lastFetched": "2026-12-09T14:34:48.578305"
     },
     "HB1012": {
       "status": "prefiled",
       "contentHash": "111a20cd",
-      "lastFetched": "2026-12-09T00:37:05.448489"
+      "lastFetched": "2026-12-09T14:34:48.827572"
     },
     "HB1013": {
       "status": "prefiled",
       "contentHash": "111a20cd",
-      "lastFetched": "2026-12-09T00:37:05.708626"
+      "lastFetched": "2026-12-09T14:34:49.073313"
     },
     "SB5000": {
       "status": "prefiled",
       "contentHash": "69ca3123",
-      "lastFetched": "2026-12-09T00:37:05.980195"
+      "lastFetched": "2026-12-09T14:34:49.390591"
     },
     "SB5001": {
       "status": "prefiled",
       "contentHash": "69ca3123",
-      "lastFetched": "2026-12-09T00:37:06.241907"
+      "lastFetched": "2026-12-09T14:34:49.651015"
     },
     "SB5002": {
       "status": "prefiled",
       "contentHash": "69ca3123",
-      "lastFetched": "2026-12-09T00:37:06.493321"
+      "lastFetched": "2026-12-09T14:34:49.936318"
     },
     "SB5003": {
       "status": "prefiled",
       "contentHash": "fcca5bca",
-      "lastFetched": "2026-12-09T00:37:06.741941"
+      "lastFetched": "2026-12-09T14:34:50.184587"
     },
     "SB5004": {
       "status": "prefiled",
       "contentHash": "69ca3123",
-      "lastFetched": "2026-12-09T00:37:06.990167"
+      "lastFetched": "2026-12-09T14:34:50.440292"
     },
     "SB5005": {
       "status": "prefiled",
       "contentHash": "69ca3123",
-      "lastFetched": "2026-12-09T00:37:07.250060"
+      "lastFetched": "2026-12-09T14:34:50.724954"
     },
     "SB5006": {
       "status": "prefiled",
       "contentHash": "69ca3123",
-      "lastFetched": "2026-12-09T00:37:07.500646"
+      "lastFetched": "2026-12-09T14:34:50.969829"
     },
     "SB5007": {
       "status": "prefiled",
       "contentHash": "69ca3123",
-      "lastFetched": "2026-12-09T00:37:07.750118"
+      "lastFetched": "2026-12-09T14:34:51.233811"
     },
     "SB5008": {
       "status": "prefiled",
       "contentHash": "4faa14f6",
-      "lastFetched": "2026-12-09T00:37:08.003602"
+      "lastFetched": "2026-12-09T14:34:51.480812"
     },
     "SB5009": {
       "status": "prefiled",
       "contentHash": "c92ba543",
-      "lastFetched": "2026-12-09T00:37:08.273511"
+      "lastFetched": "2026-12-09T14:34:52.024583"
     },
     "SB5010": {
       "status": "prefiled",
       "contentHash": "c92ba543",
-      "lastFetched": "2026-12-09T00:37:08.534302"
+      "lastFetched": "2026-12-09T14:34:52.273600"
     },
     "SB5011": {
       "status": "prefiled",
       "contentHash": "afffc615",
-      "lastFetched": "2026-12-09T00:37:08.801702"
+      "lastFetched": "2026-12-09T14:34:52.559481"
     },
     "SB5012": {
       "status": "prefiled",
       "contentHash": "afffc615",
-      "lastFetched": "2026-12-09T00:37:09.064227"
+      "lastFetched": "2026-12-09T14:34:52.803467"
     },
     "SB5013": {
       "status": "prefiled",
       "contentHash": "afffc615",
-      "lastFetched": "2026-12-09T00:37:09.322118"
+      "lastFetched": "2026-12-09T14:34:53.054227"
     },
     "SB5014": {
       "status": "prefiled",
       "contentHash": "69ca3123",
-      "lastFetched": "2026-12-09T00:37:09.576282"
+      "lastFetched": "2026-12-09T14:34:53.351762"
     },
     "SB5015": {
       "status": "prefiled",
       "contentHash": "afffc615",
-      "lastFetched": "2026-12-09T00:37:09.830507"
+      "lastFetched": "2026-12-09T14:34:53.604707"
     },
     "SB5016": {
       "status": "prefiled",
       "contentHash": "87ef6dba",
-      "lastFetched": "2026-12-09T00:37:10.082307"
+      "lastFetched": "2026-12-09T14:34:53.856911"
     },
     "SB5017": {
       "status": "prefiled",
       "contentHash": "87ef6dba",
-      "lastFetched": "2026-12-09T00:37:10.336866"
+      "lastFetched": "2026-12-09T14:34:54.107509"
     },
     "SB5018": {
       "status": "prefiled",
       "contentHash": "87ef6dba",
-      "lastFetched": "2026-12-09T00:37:10.594295"
+      "lastFetched": "2026-12-09T14:34:54.414670"
     },
     "SB5019": {
       "status": "prefiled",
       "contentHash": "87ef6dba",
-      "lastFetched": "2026-12-09T00:37:10.844602"
+      "lastFetched": "2026-12-09T14:34:54.674397"
     },
     "SB5020": {
       "status": "prefiled",
       "contentHash": "87ef6dba",
-      "lastFetched": "2026-12-09T00:37:11.090748"
+      "lastFetched": "2026-12-09T14:34:55.263944"
     },
     "SB5021": {
       "status": "prefiled",
       "contentHash": "d4d78d9b",
-      "lastFetched": "2026-12-09T00:37:11.356400"
+      "lastFetched": "2026-12-09T14:34:55.511389"
     },
     "SB5022": {
       "status": "prefiled",
       "contentHash": "d4d78d9b",
-      "lastFetched": "2026-12-09T00:37:11.623891"
+      "lastFetched": "2026-12-09T14:34:56.070945"
     },
     "SB5023": {
       "status": "prefiled",
       "contentHash": "d4d78d9b",
-      "lastFetched": "2026-12-09T00:37:11.877244"
+      "lastFetched": "2026-12-09T14:34:56.363563"
     },
     "SB5024": {
       "status": "prefiled",
       "contentHash": "360143b8",
-      "lastFetched": "2026-12-09T00:37:12.126510"
+      "lastFetched": "2026-12-09T14:34:56.612135"
     },
     "SB5025": {
       "status": "prefiled",
       "contentHash": "47ccc70b",
-      "lastFetched": "2026-12-09T00:37:12.380675"
+      "lastFetched": "2026-12-09T14:34:56.861177"
     },
     "SB5026": {
       "status": "prefiled",
       "contentHash": "47ccc70b",
-      "lastFetched": "2026-12-09T00:37:12.631484"
+      "lastFetched": "2026-12-09T14:34:57.102936"
     },
     "SB5027": {
       "status": "prefiled",
       "contentHash": "afffc615",
-      "lastFetched": "2026-12-09T00:37:12.887887"
+      "lastFetched": "2026-12-09T14:34:57.366121"
     },
     "SB5028": {
       "status": "prefiled",
       "contentHash": "fcca5bca",
-      "lastFetched": "2026-12-09T00:37:13.137772"
+      "lastFetched": "2026-12-09T14:34:57.632693"
     },
     "SB5029": {
       "status": "prefiled",
       "contentHash": "fcca5bca",
-      "lastFetched": "2026-12-09T00:37:13.397395"
+      "lastFetched": "2026-12-09T14:34:57.874201"
     },
     "SB5030": {
       "status": "prefiled",
       "contentHash": "360143b8",
-      "lastFetched": "2026-12-09T00:37:13.849951"
+      "lastFetched": "2026-12-09T14:34:58.118303"
     },
     "SB5031": {
       "status": "prefiled",
       "contentHash": "47ccc70b",
-      "lastFetched": "2026-12-09T00:37:14.109166"
+      "lastFetched": "2026-12-09T14:34:58.420657"
     },
     "SB5032": {
       "status": "prefiled",
       "contentHash": "47ccc70b",
-      "lastFetched": "2026-12-09T00:37:14.375367"
+      "lastFetched": "2026-12-09T14:34:58.676325"
     },
     "HJR4200": {
       "status": "prefiled",
       "contentHash": "b0aa6532",
-      "lastFetched": "2026-12-09T00:37:14.629204"
+      "lastFetched": "2026-12-09T14:34:58.919609"
     },
     "HB1000": {
       "status": "prefiled",
       "contentHash": "5f2e5524",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:34:59.163841"
     },
     "HB1014": {
       "status": "prefiled",
       "contentHash": "ef9bc92e",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:34:59.433038"
     },
     "HB1015": {
       "status": "prefiled",
       "contentHash": "fda8abeb",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:34:59.685877"
     },
     "HB1016": {
       "status": "prefiled",
       "contentHash": "fda8abeb",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:34:59.942543"
     },
     "HB1017": {
       "status": "prefiled",
       "contentHash": "fda8abeb",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:00.205241"
     },
     "HB1018": {
       "status": "prefiled",
       "contentHash": "fda8abeb",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:00.451844"
     },
     "HB1019": {
       "status": "prefiled",
       "contentHash": "fda8abeb",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:00.697754"
     },
     "HB1020": {
       "status": "prefiled",
       "contentHash": "fda8abeb",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:00.941725"
     },
     "HB1021": {
       "status": "prefiled",
       "contentHash": "fda8abeb",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:01.242463"
     },
     "HB1022": {
       "status": "prefiled",
       "contentHash": "fda8abeb",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:01.493537"
     },
     "HB1023": {
       "status": "prefiled",
       "contentHash": "bcdce77a",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:01.749326"
     },
     "HB1024": {
       "status": "prefiled",
       "contentHash": "c79d9158",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:01.996948"
     },
     "HB1025": {
       "status": "prefiled",
       "contentHash": "c79d9158",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:02.240850"
     },
     "HB1026": {
       "status": "prefiled",
       "contentHash": "111a20cd",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:02.509644"
     },
     "HB1027": {
       "status": "prefiled",
       "contentHash": "111a20cd",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:02.768718"
     },
     "SB5033": {
       "status": "prefiled",
       "contentHash": "637604d1",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:03.011955"
     },
     "SB5034": {
       "status": "prefiled",
       "contentHash": "637604d1",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:03.548976"
     },
     "SB5035": {
       "status": "prefiled",
       "contentHash": "afffc615",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:04.054975"
     },
     "SB5036": {
       "status": "prefiled",
       "contentHash": "4faa14f6",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:04.367965"
     },
     "SB5037": {
       "status": "prefiled",
       "contentHash": "df05e5a3",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:04.622310"
     },
     "SB5038": {
       "status": "prefiled",
       "contentHash": "df05e5a3",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:04.873591"
     },
     "SB5039": {
       "status": "prefiled",
       "contentHash": "df05e5a3",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:05.118261"
     },
     "SB5040": {
       "status": "prefiled",
       "contentHash": "df05e5a3",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:05.361877"
     },
     "SB5041": {
       "status": "prefiled",
       "contentHash": "df05e5a3",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:05.607573"
     },
     "SB5042": {
       "status": "prefiled",
       "contentHash": "00f3c426",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:05.851375"
     },
     "SB5043": {
       "status": "prefiled",
       "contentHash": "482a92da",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:06.106061"
     },
     "SB5044": {
       "status": "prefiled",
       "contentHash": "69ca3123",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:06.360070"
     },
     "SB5045": {
       "status": "prefiled",
       "contentHash": "d4d78d9b",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:06.613421"
     },
     "SB5046": {
       "status": "prefiled",
       "contentHash": "d4d78d9b",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:06.867838"
     },
     "SB5047": {
       "status": "prefiled",
       "contentHash": "d770daa6",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:07.123214"
     },
     "SB5048": {
       "status": "prefiled",
       "contentHash": "00f3c426",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:07.383334"
     },
     "SB5049": {
       "status": "prefiled",
       "contentHash": "69ca3123",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:07.633038"
     },
     "SB5050": {
       "status": "prefiled",
       "contentHash": "c89fcabd",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:07.891077"
     },
     "SB5051": {
       "status": "prefiled",
       "contentHash": "87ef6dba",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:08.147650"
     },
     "SB5052": {
       "status": "prefiled",
       "contentHash": "ab0e7247",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:08.397947"
     },
     "SB5053": {
       "status": "prefiled",
       "contentHash": "ab0e7247",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:08.645761"
     },
     "SB5054": {
       "status": "prefiled",
       "contentHash": "ab0e7247",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:08.899853"
     },
     "SB5055": {
       "status": "prefiled",
       "contentHash": "ab0e7247",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:09.158133"
     },
     "SB5056": {
       "status": "prefiled",
       "contentHash": "ab0e7247",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:09.411205"
     },
     "SB5057": {
       "status": "prefiled",
       "contentHash": "e493aafa",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:09.675720"
     },
     "HJR4201": {
       "status": "prefiled",
       "contentHash": "5010f8df",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:09.929391"
     },
     "HJR4202": {
       "status": "prefiled",
       "contentHash": "fda8abeb",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:10.179371"
     },
     "SJR8200": {
       "status": "prefiled",
       "contentHash": "df05e5a3",
-      "lastFetched": "2026-12-09T00:37:22.481685"
+      "lastFetched": "2026-12-09T14:35:10.440274"
     }
   }
 }
