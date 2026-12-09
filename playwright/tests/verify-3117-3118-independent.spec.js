@@ -6,7 +6,7 @@
  * Screenshots go to /tmp/qtest-shots/.
  */
 const base = require('@playwright/test');
-const { test: fixtureTest, expect, BILLS_FIXTURE, STALE_IDS } = require('../support/fixture-test');
+const { test: fixtureTest, staleTest, expect, BILLS_FIXTURE, STALE_IDS, STALE_BILLS_JSON } = require('../support/fixture-test');
 const fs = require('fs');
 const path = require('path');
 
@@ -27,7 +27,7 @@ const onlyStale = JSON.stringify({
 });
 
 test.describe('zero 2025-26 bills in 2027 views', () => {
-  test('real stale bills.json (3757 bills, all 2025-26): zero cards, zero counts, all nav types', async ({ page }) => {
+  staleTest('real stale bills.json (3757 bills, all 2025-26): zero cards, zero counts, all nav types', async ({ page }) => {
     await page.goto('/');
     await ready(page);
     await expect(page.locator('.bill-card')).toHaveCount(0);
@@ -37,8 +37,8 @@ test.describe('zero 2025-26 bills in 2027 views', () => {
       await expect(page.locator('.bill-card')).toHaveCount(0);
     }
     await expect(page.locator('#totalBills')).toHaveText('0');
-    // Stale cache in localStorage too (fetch fails -> cache path), using the real data file.
-    const real = await (await page.request.get('/data/bills.json')).text();
+    // Stale cache in localStorage too (fetch fails -> cache path), using the archived 2025-26 file.
+    const real = STALE_BILLS_JSON;
     await page.route('**/data/bills.json*', (r) => r.abort());
     await page.addInitScript((c) => localStorage.setItem('billsData', c), real);
     await page.goto('/');
@@ -164,7 +164,7 @@ test.describe('screenshots and keyboard/a11y spot checks', () => {
     await expect(page.locator('[aria-current="page"]')).toHaveCount(1);
   });
 
-  test('developmentBanner:false removes banner and nothing else changes', async ({ page }) => {
+  staleTest('developmentBanner:false removes banner and nothing else changes', async ({ page }) => {
     await page.route('**/data/session.json*', async (route) => {
       const res = await route.fetch();
       const json = await res.json();

@@ -38,7 +38,7 @@ jobs:
       - name: Run unit tests
         run: |
           if [ -d "tests" ]; then
-            python -m pytest tests/ -v --tb=short || echo "Tests completed with warnings"
+            python -m pytest tests/ -v --tb=short
           else
             echo "No tests found, skipping..."
           fi
