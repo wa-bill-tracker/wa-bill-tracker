@@ -1,26 +1,26 @@
 {
-  "generated": "2026-12-09T14:35:16.771295",
-  "totalBills": 90,
+  "generated": "2026-12-10T16:41:37.030908",
+  "totalBills": 117,
   "byStatus": {
-    "prefiled": 90
+    "prefiled": 117
   },
   "byCommittee": {
-    "Unassigned": 90
+    "Unassigned": 117
   },
   "byPriority": {
-    "medium": 81,
-    "high": 6,
-    "low": 3
+    "medium": 102,
+    "high": 10,
+    "low": 5
   },
   "byTopic": {
-    "Tax & Revenue": 4,
-    "General Government": 38,
-    "Public Safety": 8,
+    "Tax & Revenue": 6,
+    "General Government": 53,
+    "Public Safety": 11,
     "Business": 4,
-    "Healthcare": 5,
-    "Transportation": 1,
+    "Healthcare": 8,
+    "Transportation": 4,
     "Environment": 2,
-    "Education": 16,
+    "Education": 17,
     "Housing": 3,
     "Social Services": 5,
     "Technology": 4
@@ -28,55 +28,69 @@
   "bySponsor": {
     "(Scott, S)": 1,
     "(Walsh)": 4,
-    "(Leavitt)": 4,
+    "(Leavitt)": 5,
     "(Cortes)": 7,
     "(Abbarno)": 1,
     "(Engell)": 1,
     "(Berry)": 2,
     "(Low)": 4,
     "(Steele)": 1,
-    "(Marshall)": 9,
+    "(Marshall)": 10,
     "(Ortiz-Self)": 2,
+    "(Klicker)": 1,
+    "(Zahn)": 3,
+    "(Peterson)": 1,
+    "(Stonier)": 3,
     "(Nobles)": 10,
     "(Pedersen)": 3,
-    "(Muzzall)": 2,
+    "(Muzzall)": 3,
     "(Hansen)": 2,
     "(Christian)": 6,
-    "(Torres)": 5,
+    "(Torres)": 6,
     "(Dufault)": 2,
     "(Wilson, J.)": 4,
     "(Bateman)": 2,
-    "(Fortunato)": 6,
+    "(Fortunato)": 7,
     "(Holy)": 2,
     "(MacEwen)": 1,
     "(Dhingra)": 1,
     "(Wilson, C.)": 1,
-    "(Wagoner)": 5,
-    "(Short)": 1,
-    "(Stonier)": 1
+    "(Wagoner)": 13,
+    "(Short)": 2,
+    "(Riccelli)": 5,
+    "(Valdez)": 1
   },
   "byType": {
-    "HB": 28,
-    "SB": 58,
+    "HB": 36,
+    "SB": 75,
+    "JM": 2,
     "JR": 4
   },
   "byAgency": {
-    "House": 31,
-    "Senate": 59
+    "House": 40,
+    "Senate": 77
   },
-  "recentlyUpdated": 90,
-  "updatedToday": 43,
+  "recentlyUpdated": 117,
+  "updatedToday": 27,
   "topSponsors": [
+    [
+      "(Wagoner)",
+      13
+    ],
+    [
+      "(Marshall)",
+      10
+    ],
     [
       "(Nobles)",
       10
     ],
     [
-      "(Marshall)",
-      9
+      "(Cortes)",
+      7
     ],
     [
-      "(Cortes)",
+      "(Fortunato)",
       7
     ],
     [
@@ -84,23 +98,19 @@
       6
     ],
     [
-      "(Fortunato)",
+      "(Torres)",
       6
     ],
     [
-      "(Torres)",
+      "(Leavitt)",
       5
     ],
     [
-      "(Wagoner)",
+      "(Riccelli)",
       5
     ],
     [
       "(Walsh)",
-      4
-    ],
-    [
-      "(Leavitt)",
       4
     ],
     [
@@ -112,7 +122,19 @@
       4
     ],
     [
+      "(Zahn)",
+      3
+    ],
+    [
+      "(Stonier)",
+      3
+    ],
+    [
       "(Pedersen)",
+      3
+    ],
+    [
+      "(Muzzall)",
       3
     ],
     [
@@ -124,28 +146,12 @@
       2
     ],
     [
-      "(Muzzall)",
-      2
-    ],
-    [
       "(Hansen)",
       2
     ],
     [
       "(Dufault)",
       2
-    ],
-    [
-      "(Bateman)",
-      2
-    ],
-    [
-      "(Holy)",
-      2
-    ],
-    [
-      "(Scott, S)",
-      1
     ]
   ]
 }
