@@ -1,26 +1,26 @@
 {
-  "generated": "2026-12-10T16:41:37.030908",
-  "totalBills": 117,
+  "generated": "2026-12-11T17:55:22.932990",
+  "totalBills": 121,
   "byStatus": {
-    "prefiled": 117
+    "prefiled": 121
   },
   "byCommittee": {
-    "Unassigned": 117
+    "Unassigned": 121
   },
   "byPriority": {
-    "medium": 102,
-    "high": 10,
+    "medium": 105,
+    "high": 11,
     "low": 5
   },
   "byTopic": {
     "Tax & Revenue": 6,
-    "General Government": 53,
+    "General Government": 54,
     "Public Safety": 11,
     "Business": 4,
-    "Healthcare": 8,
+    "Healthcare": 10,
     "Transportation": 4,
     "Environment": 2,
-    "Education": 17,
+    "Education": 18,
     "Housing": 3,
     "Social Services": 5,
     "Technology": 4
@@ -51,27 +51,29 @@
     "(Wilson, J.)": 4,
     "(Bateman)": 2,
     "(Fortunato)": 7,
-    "(Holy)": 2,
+    "(Holy)": 4,
     "(MacEwen)": 1,
     "(Dhingra)": 1,
     "(Wilson, C.)": 1,
     "(Wagoner)": 13,
     "(Short)": 2,
     "(Riccelli)": 5,
-    "(Valdez)": 1
+    "(Valdez)": 1,
+    "(Hunt)": 1,
+    "(Liias)": 1
   },
   "byType": {
     "HB": 36,
-    "SB": 75,
+    "SB": 79,
     "JM": 2,
     "JR": 4
   },
   "byAgency": {
     "House": 40,
-    "Senate": 77
+    "Senate": 81
   },
-  "recentlyUpdated": 117,
-  "updatedToday": 27,
+  "recentlyUpdated": 121,
+  "updatedToday": 4,
   "topSponsors": [
     [
       "(Wagoner)",
@@ -122,6 +124,10 @@
       4
     ],
     [
+      "(Holy)",
+      4
+    ],
+    [
       "(Zahn)",
       3
     ],
@@ -147,10 +153,6 @@
     ],
     [
       "(Hansen)",
-      2
-    ],
-    [
-      "(Dufault)",
       2
     ]
   ]
