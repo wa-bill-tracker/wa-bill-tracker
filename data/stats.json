@@ -1,32 +1,32 @@
 {
-  "generated": "2026-12-12T16:45:18.431471",
-  "totalBills": 146,
+  "generated": "2026-12-13T15:48:56.805057",
+  "totalBills": 151,
   "byStatus": {
-    "prefiled": 146
+    "prefiled": 151
   },
   "byCommittee": {
-    "Unassigned": 146
+    "Unassigned": 151
   },
   "byPriority": {
-    "medium": 125,
+    "medium": 130,
     "high": 14,
     "low": 7
   },
   "byTopic": {
-    "Tax & Revenue": 12,
-    "General Government": 65,
-    "Public Safety": 12,
+    "Tax & Revenue": 13,
+    "General Government": 77,
+    "Public Safety": 11,
     "Business": 4,
     "Healthcare": 14,
     "Transportation": 4,
     "Environment": 2,
-    "Education": 20,
-    "Housing": 3,
-    "Social Services": 5,
-    "Technology": 5
+    "Education": 19,
+    "Housing": 2,
+    "Social Services": 2,
+    "Technology": 3
   },
   "bySponsor": {
-    "(Scott, S.)": 1,
+    "(Scott, S.)": 2,
     "(Walsh)": 4,
     "(Leavitt)": 8,
     "(Cortes)": 7,
@@ -34,13 +34,14 @@
     "(Engell)": 1,
     "(Berry)": 2,
     "(Low)": 5,
-    "(Steele)": 1,
+    "(Steele)": 2,
     "(Marshall)": 10,
-    "(Ortiz-Self)": 4,
+    "(Ortiz-Self)": 5,
     "(Klicker)": 1,
-    "(Zahn)": 3,
+    "(Zahn)": 4,
     "(Peterson)": 2,
     "(Stonier)": 3,
+    "(Bergquist)": 1,
     "(Barnard)": 3,
     "(Stearns)": 1,
     "(Rule)": 1,
@@ -73,17 +74,17 @@
     "(Trudeau)": 1
   },
   "byType": {
-    "HB": 52,
+    "HB": 57,
     "SB": 88,
     "JM": 2,
     "JR": 4
   },
   "byAgency": {
-    "House": 56,
+    "House": 61,
     "Senate": 90
   },
-  "recentlyUpdated": 146,
-  "updatedToday": 26,
+  "recentlyUpdated": 151,
+  "updatedToday": 151,
   "topSponsors": [
     [
       "(Wagoner)",
@@ -122,6 +123,10 @@
       5
     ],
     [
+      "(Ortiz-Self)",
+      5
+    ],
+    [
       "(Riccelli)",
       5
     ],
@@ -130,7 +135,7 @@
       4
     ],
     [
-      "(Ortiz-Self)",
+      "(Zahn)",
       4
     ],
     [
@@ -144,10 +149,6 @@
     [
       "(Lovick)",
       4
-    ],
-    [
-      "(Zahn)",
-      3
     ],
     [
       "(Stonier)",
