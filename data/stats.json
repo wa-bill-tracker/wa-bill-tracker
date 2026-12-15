@@ -1,62 +1,74 @@
 {
-  "generated": "2026-12-14T17:07:48.098986",
-  "totalBills": 151,
+  "generated": "2026-12-15T21:29:04.077032",
+  "totalBills": 199,
   "byStatus": {
-    "prefiled": 151
+    "prefiled": 199
   },
   "byCommittee": {
-    "Unassigned": 151
+    "Unassigned": 199
   },
   "byPriority": {
-    "medium": 130,
-    "high": 14,
-    "low": 7
+    "medium": 167,
+    "high": 24,
+    "low": 8
   },
   "byTopic": {
-    "Tax & Revenue": 13,
-    "General Government": 77,
-    "Public Safety": 11,
-    "Business": 4,
-    "Healthcare": 14,
-    "Transportation": 4,
+    "Tax & Revenue": 20,
+    "General Government": 102,
+    "Public Safety": 14,
+    "Business": 7,
+    "Healthcare": 17,
+    "Transportation": 7,
     "Environment": 2,
     "Education": 19,
-    "Housing": 2,
-    "Social Services": 2,
+    "Housing": 3,
+    "Social Services": 3,
+    "Agriculture": 2,
     "Technology": 3
   },
   "bySponsor": {
-    "(Scott, S.)": 2,
-    "(Walsh)": 4,
-    "(Leavitt)": 8,
-    "(Cortes)": 7,
+    "(Scott, S.)": 3,
+    "(Walsh)": 6,
+    "(Leavitt)": 10,
+    "(Cortes)": 8,
     "(Abbarno)": 1,
-    "(Engell)": 1,
-    "(Berry)": 2,
-    "(Low)": 5,
-    "(Steele)": 2,
+    "(Engell)": 2,
+    "(Berry)": 3,
+    "(Low)": 6,
+    "(Steele)": 3,
     "(Marshall)": 10,
-    "(Ortiz-Self)": 5,
-    "(Klicker)": 1,
+    "(Ortiz-Self)": 6,
+    "(Klicker)": 2,
     "(Zahn)": 4,
-    "(Peterson)": 2,
-    "(Stonier)": 3,
+    "(Peterson)": 3,
+    "(Stonier)": 4,
     "(Bergquist)": 1,
     "(Barnard)": 3,
-    "(Stearns)": 1,
+    "(Stearns)": 2,
     "(Rule)": 1,
     "(Taylor)": 1,
-    "(Couture)": 1,
+    "(Couture)": 7,
     "(Pollet)": 2,
-    "(Nobles)": 10,
-    "(Pedersen)": 3,
+    "(Willoughby)": 1,
+    "(Goodman)": 1,
+    "(Harless Felix)": 1,
+    "(Dent)": 1,
+    "(Abell)": 4,
+    "(Salahuddin)": 1,
+    "(Gregerson)": 1,
+    "(Reeves)": 1,
+    "(Duerr)": 1,
+    "(Hernandez Greenfield)": 1,
+    "AGNR(Abell)": 2,
+    "(Nobles)": 11,
+    "(Pedersen)": 4,
     "(Muzzall)": 3,
     "(Hansen)": 2,
-    "(Christian)": 6,
+    "(Christian)": 7,
     "(Torres)": 6,
     "(Dufault)": 3,
     "(Wilson, J.)": 4,
-    "(Bateman)": 2,
+    "(Bateman)": 4,
     "(Fortunato)": 7,
     "(Holy)": 4,
     "(MacEwen)": 1,
@@ -71,39 +83,50 @@
     "(Kauffman)": 1,
     "(Stanford)": 1,
     "(Lovick)": 4,
-    "(Trudeau)": 1
+    "(Trudeau)": 1,
+    "(Orwall)": 2,
+    "(Dozier)": 3,
+    "ANR(Bateman)": 2
   },
   "byType": {
-    "HB": 57,
-    "SB": 88,
+    "HB": 92,
+    "SB": 100,
     "JM": 2,
-    "JR": 4
+    "JR": 5
   },
   "byAgency": {
-    "House": 61,
-    "Senate": 90
+    "House": 97,
+    "Senate": 102
   },
-  "recentlyUpdated": 151,
-  "updatedToday": 0,
+  "recentlyUpdated": 199,
+  "updatedToday": 48,
   "topSponsors": [
     [
       "(Wagoner)",
       13
     ],
     [
+      "(Nobles)",
+      11
+    ],
+    [
+      "(Leavitt)",
+      10
+    ],
+    [
       "(Marshall)",
       10
     ],
     [
-      "(Nobles)",
-      10
-    ],
-    [
-      "(Leavitt)",
+      "(Cortes)",
       8
     ],
     [
-      "(Cortes)",
+      "(Couture)",
+      7
+    ],
+    [
+      "(Christian)",
       7
     ],
     [
@@ -111,7 +134,15 @@
       7
     ],
     [
-      "(Christian)",
+      "(Walsh)",
+      6
+    ],
+    [
+      "(Low)",
+      6
+    ],
+    [
+      "(Ortiz-Self)",
       6
     ],
     [
@@ -119,23 +150,23 @@
       6
     ],
     [
-      "(Low)",
-      5
-    ],
-    [
-      "(Ortiz-Self)",
-      5
-    ],
-    [
       "(Riccelli)",
       5
     ],
     [
-      "(Walsh)",
+      "(Zahn)",
       4
     ],
     [
-      "(Zahn)",
+      "(Stonier)",
+      4
+    ],
+    [
+      "(Abell)",
+      4
+    ],
+    [
+      "(Pedersen)",
       4
     ],
     [
@@ -143,28 +174,12 @@
       4
     ],
     [
+      "(Bateman)",
+      4
+    ],
+    [
       "(Holy)",
       4
-    ],
-    [
-      "(Lovick)",
-      4
-    ],
-    [
-      "(Stonier)",
-      3
-    ],
-    [
-      "(Barnard)",
-      3
-    ],
-    [
-      "(Pedersen)",
-      3
-    ],
-    [
-      "(Muzzall)",
-      3
     ]
   ]
 }
