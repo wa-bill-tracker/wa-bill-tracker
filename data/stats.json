@@ -1,30 +1,31 @@
 {
-  "generated": "2026-12-16T13:21:54.433816",
-  "totalBills": 212,
+  "generated": "2026-12-16T22:09:13.038880",
+  "totalBills": 225,
   "byStatus": {
-    "prefiled": 212
+    "prefiled": 223,
+    "floor": 2
   },
   "byCommittee": {
-    "Unassigned": 212
+    "Unassigned": 225
   },
   "byPriority": {
-    "medium": 176,
-    "high": 28,
+    "medium": 187,
+    "high": 30,
     "low": 8
   },
   "byTopic": {
     "Tax & Revenue": 21,
-    "General Government": 105,
-    "Public Safety": 16,
+    "General Government": 109,
+    "Public Safety": 17,
     "Business": 7,
-    "Healthcare": 19,
+    "Healthcare": 22,
     "Transportation": 8,
     "Environment": 2,
-    "Education": 20,
-    "Housing": 3,
+    "Education": 21,
+    "Housing": 4,
     "Social Services": 5,
     "Agriculture": 2,
-    "Technology": 4
+    "Technology": 7
   },
   "bySponsor": {
     "(Scott, S.)": 3,
@@ -40,14 +41,14 @@
     "(Ortiz-Self)": 6,
     "(Klicker)": 2,
     "(Zahn)": 4,
-    "(Peterson)": 3,
+    "(Peterson)": 5,
     "(Stonier)": 4,
     "(Bergquist)": 1,
     "(Barnard)": 3,
     "(Stearns)": 2,
     "(Rule)": 1,
     "(Taylor)": 1,
-    "(Couture)": 7,
+    "(Couture)": 9,
     "(Pollet)": 2,
     "(Willoughby)": 1,
     "(Goodman)": 1,
@@ -59,6 +60,10 @@
     "(Reeves)": 1,
     "(Duerr)": 1,
     "(Hernandez Greenfield)": 1,
+    "(Parshley)": 6,
+    "(Obras)": 1,
+    "(Fosse)": 1,
+    "(Richards)": 1,
     "AGNR(Abell)": 2,
     "(Nobles)": 13,
     "(Pedersen)": 4,
@@ -92,17 +97,17 @@
     "ANR(Bateman)": 2
   },
   "byType": {
-    "HB": 92,
+    "HB": 105,
     "SB": 113,
     "JM": 2,
     "JR": 5
   },
   "byAgency": {
-    "House": 97,
+    "House": 110,
     "Senate": 115
   },
-  "recentlyUpdated": 212,
-  "updatedToday": 17,
+  "recentlyUpdated": 225,
+  "updatedToday": 32,
   "topSponsors": [
     [
       "(Wagoner)",
@@ -125,12 +130,12 @@
       9
     ],
     [
-      "(Fortunato)",
-      8
+      "(Couture)",
+      9
     ],
     [
-      "(Couture)",
-      7
+      "(Fortunato)",
+      8
     ],
     [
       "(Christian)",
@@ -149,8 +154,16 @@
       6
     ],
     [
+      "(Parshley)",
+      6
+    ],
+    [
       "(Torres)",
       6
+    ],
+    [
+      "(Peterson)",
+      5
     ],
     [
       "(Riccelli)",
@@ -174,14 +187,6 @@
     ],
     [
       "(Muzzall)",
-      4
-    ],
-    [
-      "(Wilson, J.)",
-      4
-    ],
-    [
-      "(Bateman)",
       4
     ]
   ]
