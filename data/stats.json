@@ -1,29 +1,29 @@
 {
-  "generated": "2026-12-16T22:09:13.038880",
-  "totalBills": 225,
+  "generated": "2026-12-17T08:17:12.357569",
+  "totalBills": 235,
   "byStatus": {
-    "prefiled": 223,
+    "prefiled": 233,
     "floor": 2
   },
   "byCommittee": {
-    "Unassigned": 225
+    "Unassigned": 235
   },
   "byPriority": {
-    "medium": 187,
-    "high": 30,
+    "medium": 195,
+    "high": 32,
     "low": 8
   },
   "byTopic": {
     "Tax & Revenue": 21,
-    "General Government": 109,
-    "Public Safety": 17,
+    "General Government": 114,
+    "Public Safety": 19,
     "Business": 7,
     "Healthcare": 22,
     "Transportation": 8,
     "Environment": 2,
-    "Education": 21,
+    "Education": 23,
     "Housing": 4,
-    "Social Services": 5,
+    "Social Services": 6,
     "Agriculture": 2,
     "Technology": 7
   },
@@ -31,7 +31,7 @@
     "(Scott, S.)": 3,
     "(Walsh)": 6,
     "(Leavitt)": 10,
-    "(Cortes)": 9,
+    "(Cortes)": 10,
     "(Abbarno)": 1,
     "(Engell)": 2,
     "(Berry)": 3,
@@ -65,14 +65,14 @@
     "(Fosse)": 1,
     "(Richards)": 1,
     "AGNR(Abell)": 2,
-    "(Nobles)": 13,
+    "(Nobles)": 15,
     "(Pedersen)": 4,
     "(Muzzall)": 4,
     "(Hansen)": 2,
     "(Christian)": 7,
     "(Torres)": 6,
     "(Dufault)": 3,
-    "(Wilson, J.)": 4,
+    "(Wilson, J.)": 5,
     "(Bateman)": 4,
     "(Fortunato)": 8,
     "(Holy)": 4,
@@ -85,49 +85,50 @@
     "(Valdez)": 1,
     "(Hunt)": 1,
     "(Liias)": 2,
-    "(Kauffman)": 1,
+    "(Kauffman)": 3,
     "(Stanford)": 1,
-    "(Lovick)": 4,
-    "(Trudeau)": 1,
+    "(Lovick)": 5,
+    "(Trudeau)": 3,
     "(Orwall)": 2,
     "(Dozier)": 4,
     "(Krishnadasan)": 1,
     "(Ryu)": 1,
     "(Mena)": 1,
+    "(Harris)": 1,
     "ANR(Bateman)": 2
   },
   "byType": {
     "HB": 105,
-    "SB": 113,
+    "SB": 123,
     "JM": 2,
     "JR": 5
   },
   "byAgency": {
     "House": 110,
-    "Senate": 115
+    "Senate": 125
   },
-  "recentlyUpdated": 225,
-  "updatedToday": 32,
+  "recentlyUpdated": 235,
+  "updatedToday": 10,
   "topSponsors": [
+    [
+      "(Nobles)",
+      15
+    ],
     [
       "(Wagoner)",
       14
-    ],
-    [
-      "(Nobles)",
-      13
     ],
     [
       "(Leavitt)",
       10
     ],
     [
-      "(Marshall)",
+      "(Cortes)",
       10
     ],
     [
-      "(Cortes)",
-      9
+      "(Marshall)",
+      10
     ],
     [
       "(Couture)",
@@ -166,7 +167,15 @@
       5
     ],
     [
+      "(Wilson, J.)",
+      5
+    ],
+    [
       "(Riccelli)",
+      5
+    ],
+    [
+      "(Lovick)",
       5
     ],
     [
@@ -179,14 +188,6 @@
     ],
     [
       "(Abell)",
-      4
-    ],
-    [
-      "(Pedersen)",
-      4
-    ],
-    [
-      "(Muzzall)",
       4
     ]
   ]
