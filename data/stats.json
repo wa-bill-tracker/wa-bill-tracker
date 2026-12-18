@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T07:57:07.921046",
+  "generated": "2026-12-18T18:44:32.746700",
   "totalBills": 253,
   "byStatus": {
     "prefiled": 251,
@@ -36,11 +36,11 @@
     "(Engell)": 2,
     "(Berry)": 3,
     "(Low)": 7,
-    "(Steele)": 4,
+    "(Steele)": 3,
     "(Marshall)": 10,
     "(Ortiz-Self)": 6,
     "(Klicker)": 2,
-    "(Zahn)": 4,
+    "(Zahn)": 5,
     "(Peterson)": 5,
     "(Stonier)": 4,
     "(Bergquist)": 1,
@@ -111,7 +111,7 @@
     "Senate": 133
   },
   "recentlyUpdated": 253,
-  "updatedToday": 18,
+  "updatedToday": 19,
   "topSponsors": [
     [
       "(Nobles)",
@@ -166,6 +166,10 @@
       6
     ],
     [
+      "(Zahn)",
+      5
+    ],
+    [
       "(Peterson)",
       5
     ],
@@ -182,15 +186,11 @@
       5
     ],
     [
-      "(Steele)",
-      4
-    ],
-    [
-      "(Zahn)",
-      4
-    ],
-    [
       "(Stonier)",
+      4
+    ],
+    [
+      "(Barnard)",
       4
     ]
   ]
