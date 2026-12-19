@@ -1,40 +1,40 @@
 {
-  "generated": "2026-12-18T18:44:32.746700",
-  "totalBills": 253,
+  "generated": "2026-12-19T07:40:29.811048",
+  "totalBills": 271,
   "byStatus": {
-    "prefiled": 251,
+    "prefiled": 269,
     "floor": 2
   },
   "byCommittee": {
-    "Unassigned": 253
+    "Unassigned": 271
   },
   "byPriority": {
-    "medium": 212,
+    "medium": 230,
     "high": 32,
     "low": 9
   },
   "byTopic": {
     "Tax & Revenue": 22,
-    "General Government": 122,
-    "Public Safety": 21,
+    "General Government": 131,
+    "Public Safety": 22,
     "Business": 7,
-    "Healthcare": 23,
+    "Healthcare": 24,
     "Transportation": 8,
-    "Environment": 2,
-    "Education": 24,
+    "Environment": 3,
+    "Education": 28,
     "Housing": 6,
-    "Social Services": 6,
+    "Social Services": 7,
     "Agriculture": 2,
-    "Technology": 10
+    "Technology": 11
   },
   "bySponsor": {
     "(Scott, S.)": 3,
     "(Walsh)": 6,
-    "(Leavitt)": 10,
+    "(Leavitt)": 12,
     "(Cortes)": 11,
     "(Abbarno)": 1,
     "(Engell)": 2,
-    "(Berry)": 3,
+    "(Berry)": 4,
     "(Low)": 7,
     "(Steele)": 3,
     "(Marshall)": 10,
@@ -53,7 +53,7 @@
     "(Willoughby)": 1,
     "(Goodman)": 1,
     "(Harless Felix)": 1,
-    "(Dent)": 1,
+    "(Dent)": 2,
     "(Abell)": 4,
     "(Salahuddin)": 1,
     "(Gregerson)": 1,
@@ -67,11 +67,13 @@
     "(Ewing)": 3,
     "(Shavers)": 1,
     "(Kloba)": 3,
+    "(Perez, D.)": 1,
+    "(Doglio)": 1,
     "AGNR(Abell)": 2,
     "(Nobles)": 15,
     "(Pedersen)": 4,
     "(Muzzall)": 4,
-    "(Hansen)": 2,
+    "(Hansen)": 3,
     "(Christian)": 7,
     "(Torres)": 6,
     "(Dufault)": 3,
@@ -85,33 +87,35 @@
     "(Wagoner)": 14,
     "(Short)": 3,
     "(Riccelli)": 5,
-    "(Valdez)": 2,
+    "(Valdez)": 3,
     "(Hunt)": 1,
     "(Liias)": 2,
     "(Kauffman)": 4,
     "(Stanford)": 1,
-    "(Lovick)": 5,
+    "(Lovick)": 6,
     "(Trudeau)": 3,
-    "(Orwall)": 4,
+    "(Orwall)": 7,
     "(Dozier)": 4,
     "(Krishnadasan)": 1,
     "(Ryu)": 2,
-    "(Mena)": 1,
+    "(Mena)": 2,
     "(Harris)": 2,
+    "(Wellman)": 4,
+    "(Frame)": 1,
     "ANR(Bateman)": 2
   },
   "byType": {
-    "HB": 114,
-    "SB": 131,
+    "HB": 120,
+    "SB": 143,
     "JM": 2,
     "JR": 6
   },
   "byAgency": {
-    "House": 120,
-    "Senate": 133
+    "House": 126,
+    "Senate": 145
   },
-  "recentlyUpdated": 253,
-  "updatedToday": 19,
+  "recentlyUpdated": 271,
+  "updatedToday": 18,
   "topSponsors": [
     [
       "(Nobles)",
@@ -122,12 +126,12 @@
       14
     ],
     [
-      "(Cortes)",
-      11
+      "(Leavitt)",
+      12
     ],
     [
-      "(Leavitt)",
-      10
+      "(Cortes)",
+      11
     ],
     [
       "(Marshall)",
@@ -150,6 +154,10 @@
       7
     ],
     [
+      "(Orwall)",
+      7
+    ],
+    [
       "(Walsh)",
       6
     ],
@@ -163,6 +171,10 @@
     ],
     [
       "(Torres)",
+      6
+    ],
+    [
+      "(Lovick)",
       6
     ],
     [
@@ -182,15 +194,7 @@
       5
     ],
     [
-      "(Lovick)",
-      5
-    ],
-    [
-      "(Stonier)",
-      4
-    ],
-    [
-      "(Barnard)",
+      "(Berry)",
       4
     ]
   ]
