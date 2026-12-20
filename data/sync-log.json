@@ -1,6 +1,13 @@
 {
   "logs": [
     {
+      "timestamp": "2026-12-20T15:31:09.741596",
+      "status": "success",
+      "billsCount": 263,
+      "biennium": "2027-28",
+      "year": 2027
+    },
+    {
       "timestamp": "2026-12-20T07:51:25.075749",
       "status": "success",
       "billsCount": 263,
