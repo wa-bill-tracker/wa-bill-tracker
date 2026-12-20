@@ -1,31 +1,30 @@
 {
-  "generated": "2026-12-19T18:12:42.433996",
-  "totalBills": 271,
+  "generated": "2026-12-20T07:51:25.073831",
+  "totalBills": 263,
   "byStatus": {
-    "prefiled": 269,
-    "floor": 2
+    "prefiled": 263
   },
   "byCommittee": {
-    "Unassigned": 271
+    "Unassigned": 263
   },
   "byPriority": {
-    "medium": 230,
-    "high": 32,
-    "low": 9
+    "medium": 233,
+    "high": 25,
+    "low": 5
   },
   "byTopic": {
-    "Tax & Revenue": 22,
-    "General Government": 131,
-    "Public Safety": 22,
+    "Tax & Revenue": 23,
+    "General Government": 141,
+    "Public Safety": 20,
     "Business": 7,
-    "Healthcare": 24,
+    "Healthcare": 16,
     "Transportation": 8,
-    "Environment": 3,
-    "Education": 28,
-    "Housing": 6,
-    "Social Services": 7,
+    "Environment": 4,
+    "Education": 26,
+    "Housing": 4,
+    "Social Services": 6,
     "Agriculture": 2,
-    "Technology": 11
+    "Technology": 6
   },
   "bySponsor": {
     "(Scott, S.)": 3,
@@ -54,7 +53,7 @@
     "(Goodman)": 1,
     "(Harless Felix)": 1,
     "(Dent)": 2,
-    "(Abell)": 4,
+    "(Abell)": 2,
     "(Salahuddin)": 1,
     "(Gregerson)": 1,
     "(Reeves)": 1,
@@ -69,7 +68,6 @@
     "(Kloba)": 3,
     "(Perez, D.)": 1,
     "(Doglio)": 1,
-    "AGNR(Abell)": 2,
     "(Nobles)": 15,
     "(Pedersen)": 4,
     "(Muzzall)": 4,
@@ -78,7 +76,7 @@
     "(Torres)": 6,
     "(Dufault)": 3,
     "(Wilson, J.)": 5,
-    "(Bateman)": 4,
+    "(Bateman)": 2,
     "(Fortunato)": 8,
     "(Holy)": 4,
     "(MacEwen)": 2,
@@ -101,21 +99,20 @@
     "(Mena)": 2,
     "(Harris)": 2,
     "(Wellman)": 4,
-    "(Frame)": 1,
-    "ANR(Bateman)": 2
+    "(Frame)": 1
   },
   "byType": {
-    "HB": 120,
-    "SB": 143,
+    "HB": 116,
+    "SB": 139,
     "JM": 2,
     "JR": 6
   },
   "byAgency": {
-    "House": 126,
-    "Senate": 145
+    "House": 122,
+    "Senate": 141
   },
-  "recentlyUpdated": 271,
-  "updatedToday": 18,
+  "recentlyUpdated": 263,
+  "updatedToday": 263,
   "topSponsors": [
     [
       "(Nobles)",
