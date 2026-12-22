@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T22:00:04.581854",
+  "generated": "2026-12-22T08:41:46.516057",
   "totalBills": 286,
   "byStatus": {
     "prefiled": 286
@@ -115,7 +115,7 @@
     "Senate": 147
   },
   "recentlyUpdated": 286,
-  "updatedToday": 23,
+  "updatedToday": 0,
   "topSponsors": [
     [
       "(Wagoner)",
