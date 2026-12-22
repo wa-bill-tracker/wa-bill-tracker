@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-22T08:41:46.516057",
-  "totalBills": 286,
+  "generated": "2026-12-22T20:19:24.195874",
+  "totalBills": 291,
   "byStatus": {
-    "prefiled": 286
+    "prefiled": 291
   },
   "byCommittee": {
-    "Unassigned": 286
+    "Unassigned": 291
   },
   "byPriority": {
-    "medium": 252,
+    "medium": 257,
     "high": 27,
     "low": 7
   },
   "byTopic": {
-    "Tax & Revenue": 25,
-    "General Government": 150,
+    "Tax & Revenue": 26,
+    "General Government": 154,
     "Public Safety": 20,
     "Business": 8,
     "Healthcare": 20,
@@ -49,15 +49,15 @@
     "(Taylor)": 1,
     "(Couture)": 11,
     "(Pollet)": 3,
-    "(Willoughby)": 1,
+    "(Willoughby)": 2,
     "(Goodman)": 1,
     "(Harless Felix)": 1,
-    "(Dent)": 2,
+    "(Dent)": 3,
     "(Abell)": 2,
     "(Salahuddin)": 2,
     "(Gregerson)": 1,
     "(Reeves)": 1,
-    "(Duerr)": 1,
+    "(Duerr)": 2,
     "(Hernandez Greenfield)": 1,
     "(Parshley)": 6,
     "(Obras)": 1,
@@ -71,6 +71,8 @@
     "(Farivar)": 1,
     "(Forsythe)": 1,
     "(Knott)": 1,
+    "(Fitzgibbon)": 1,
+    "(Berg, A.)": 1,
     "(Nobles)": 15,
     "(Pedersen)": 4,
     "(Muzzall)": 4,
@@ -105,17 +107,17 @@
     "(Frame)": 2
   },
   "byType": {
-    "HB": 132,
+    "HB": 137,
     "SB": 145,
     "JM": 3,
     "JR": 6
   },
   "byAgency": {
-    "House": 139,
+    "House": 144,
     "Senate": 147
   },
-  "recentlyUpdated": 286,
-  "updatedToday": 0,
+  "recentlyUpdated": 291,
+  "updatedToday": 5,
   "topSponsors": [
     [
       "(Wagoner)",
