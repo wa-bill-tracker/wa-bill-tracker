@@ -1,43 +1,43 @@
 {
-  "generated": "2026-12-23T08:37:05.821545",
-  "totalBills": 295,
+  "generated": "2026-12-23T19:53:59.693284",
+  "totalBills": 308,
   "byStatus": {
-    "prefiled": 295
+    "prefiled": 308
   },
   "byCommittee": {
-    "Unassigned": 295
+    "Unassigned": 308
   },
   "byPriority": {
-    "medium": 259,
-    "high": 28,
+    "medium": 270,
+    "high": 30,
     "low": 8
   },
   "byTopic": {
-    "Tax & Revenue": 26,
-    "General Government": 155,
-    "Public Safety": 20,
-    "Business": 8,
+    "Tax & Revenue": 27,
+    "General Government": 160,
+    "Public Safety": 21,
+    "Business": 9,
     "Healthcare": 21,
     "Transportation": 9,
     "Environment": 6,
     "Education": 31,
-    "Housing": 4,
-    "Social Services": 6,
+    "Housing": 7,
+    "Social Services": 7,
     "Agriculture": 2,
-    "Technology": 7
+    "Technology": 8
   },
   "bySponsor": {
     "(Scott, S.)": 3,
     "(Walsh)": 7,
-    "(Leavitt)": 13,
+    "(Leavitt)": 14,
     "(Cortes)": 11,
     "(Abbarno)": 1,
     "(Engell)": 2,
-    "(Berry)": 4,
+    "(Berry)": 5,
     "(Low)": 7,
     "(Steele)": 3,
     "(Marshall)": 10,
-    "(Ortiz-Self)": 6,
+    "(Ortiz-Self)": 7,
     "(Klicker)": 2,
     "(Zahn)": 5,
     "(Peterson)": 6,
@@ -47,10 +47,10 @@
     "(Stearns)": 2,
     "(Rule)": 1,
     "(Taylor)": 1,
-    "(Couture)": 11,
+    "(Couture)": 12,
     "(Pollet)": 3,
     "(Willoughby)": 2,
-    "(Goodman)": 1,
+    "(Goodman)": 2,
     "(Harless Felix)": 1,
     "(Dent)": 3,
     "(Abell)": 2,
@@ -59,20 +59,23 @@
     "(Reeves)": 1,
     "(Duerr)": 2,
     "(Hernandez Greenfield)": 1,
-    "(Parshley)": 6,
+    "(Parshley)": 7,
     "(Obras)": 1,
     "(Fosse)": 1,
     "(Richards)": 2,
-    "(Ewing)": 3,
+    "(Ewing)": 5,
     "(Shavers)": 3,
     "(Kloba)": 3,
     "(Perez, D.)": 1,
     "(Doglio)": 1,
     "(Farivar)": 1,
-    "(Forsythe)": 1,
+    "(Forsythe)": 2,
     "(Knott)": 1,
     "(Fitzgibbon)": 1,
     "(Berg, A.)": 1,
+    "(Jasmin III)": 1,
+    "(Simmons)": 2,
+    "(Bronoske)": 1,
     "(Nobles)": 15,
     "(Pedersen)": 4,
     "(Muzzall)": 4,
@@ -107,17 +110,17 @@
     "(Frame)": 3
   },
   "byType": {
-    "HB": 137,
+    "HB": 150,
     "SB": 149,
     "JM": 3,
     "JR": 6
   },
   "byAgency": {
-    "House": 144,
+    "House": 157,
     "Senate": 151
   },
-  "recentlyUpdated": 295,
-  "updatedToday": 4,
+  "recentlyUpdated": 308,
+  "updatedToday": 17,
   "topSponsors": [
     [
       "(Wagoner)",
@@ -129,14 +132,14 @@
     ],
     [
       "(Leavitt)",
-      13
-    ],
-    [
-      "(Cortes)",
-      11
+      14
     ],
     [
       "(Couture)",
+      12
+    ],
+    [
+      "(Cortes)",
       11
     ],
     [
@@ -160,6 +163,14 @@
       7
     ],
     [
+      "(Ortiz-Self)",
+      7
+    ],
+    [
+      "(Parshley)",
+      7
+    ],
+    [
       "(Christian)",
       7
     ],
@@ -172,15 +183,7 @@
       7
     ],
     [
-      "(Ortiz-Self)",
-      6
-    ],
-    [
       "(Peterson)",
-      6
-    ],
-    [
-      "(Parshley)",
       6
     ],
     [
@@ -192,11 +195,11 @@
       6
     ],
     [
-      "(Zahn)",
+      "(Berry)",
       5
     ],
     [
-      "(Wilson, J.)",
+      "(Zahn)",
       5
     ]
   ]
