@@ -1,26 +1,26 @@
 {
-  "generated": "2026-12-22T20:19:24.195874",
-  "totalBills": 291,
+  "generated": "2026-12-23T08:37:05.821545",
+  "totalBills": 295,
   "byStatus": {
-    "prefiled": 291
+    "prefiled": 295
   },
   "byCommittee": {
-    "Unassigned": 291
+    "Unassigned": 295
   },
   "byPriority": {
-    "medium": 257,
-    "high": 27,
-    "low": 7
+    "medium": 259,
+    "high": 28,
+    "low": 8
   },
   "byTopic": {
     "Tax & Revenue": 26,
-    "General Government": 154,
+    "General Government": 155,
     "Public Safety": 20,
     "Business": 8,
-    "Healthcare": 20,
+    "Healthcare": 21,
     "Transportation": 9,
-    "Environment": 5,
-    "Education": 30,
+    "Environment": 6,
+    "Education": 31,
     "Housing": 4,
     "Social Services": 6,
     "Agriculture": 2,
@@ -98,26 +98,26 @@
     "(Lovick)": 6,
     "(Trudeau)": 3,
     "(Orwall)": 7,
-    "(Dozier)": 4,
+    "(Dozier)": 7,
     "(Krishnadasan)": 1,
     "(Ryu)": 2,
     "(Mena)": 3,
     "(Harris)": 2,
     "(Wellman)": 5,
-    "(Frame)": 2
+    "(Frame)": 3
   },
   "byType": {
     "HB": 137,
-    "SB": 145,
+    "SB": 149,
     "JM": 3,
     "JR": 6
   },
   "byAgency": {
     "House": 144,
-    "Senate": 147
+    "Senate": 151
   },
-  "recentlyUpdated": 291,
-  "updatedToday": 5,
+  "recentlyUpdated": 295,
+  "updatedToday": 4,
   "topSponsors": [
     [
       "(Wagoner)",
@@ -168,6 +168,10 @@
       7
     ],
     [
+      "(Dozier)",
+      7
+    ],
+    [
       "(Ortiz-Self)",
       6
     ],
@@ -193,10 +197,6 @@
     ],
     [
       "(Wilson, J.)",
-      5
-    ],
-    [
-      "(Riccelli)",
       5
     ]
   ]
