@@ -1,27 +1,27 @@
 {
-  "generated": "2026-12-23T19:53:59.693284",
-  "totalBills": 308,
+  "generated": "2026-12-24T08:36:53.252271",
+  "totalBills": 312,
   "byStatus": {
-    "prefiled": 308
+    "prefiled": 312
   },
   "byCommittee": {
-    "Unassigned": 308
+    "Unassigned": 312
   },
   "byPriority": {
-    "medium": 270,
+    "medium": 274,
     "high": 30,
     "low": 8
   },
   "byTopic": {
     "Tax & Revenue": 27,
-    "General Government": 160,
+    "General Government": 162,
     "Public Safety": 21,
     "Business": 9,
     "Healthcare": 21,
     "Transportation": 9,
     "Environment": 6,
-    "Education": 31,
-    "Housing": 7,
+    "Education": 32,
+    "Housing": 8,
     "Social Services": 7,
     "Agriculture": 2,
     "Technology": 8
@@ -93,34 +93,34 @@
     "(Wagoner)": 16,
     "(Short)": 3,
     "(Riccelli)": 5,
-    "(Valdez)": 3,
+    "(Valdez)": 4,
     "(Hunt)": 1,
     "(Liias)": 2,
     "(Kauffman)": 4,
     "(Stanford)": 1,
-    "(Lovick)": 6,
+    "(Lovick)": 7,
     "(Trudeau)": 3,
     "(Orwall)": 7,
     "(Dozier)": 7,
     "(Krishnadasan)": 1,
     "(Ryu)": 2,
-    "(Mena)": 3,
+    "(Mena)": 5,
     "(Harris)": 2,
     "(Wellman)": 5,
     "(Frame)": 3
   },
   "byType": {
     "HB": 150,
-    "SB": 149,
+    "SB": 153,
     "JM": 3,
     "JR": 6
   },
   "byAgency": {
     "House": 157,
-    "Senate": 151
+    "Senate": 155
   },
-  "recentlyUpdated": 308,
-  "updatedToday": 17,
+  "recentlyUpdated": 312,
+  "updatedToday": 4,
   "topSponsors": [
     [
       "(Wagoner)",
@@ -175,6 +175,10 @@
       7
     ],
     [
+      "(Lovick)",
+      7
+    ],
+    [
       "(Orwall)",
       7
     ],
@@ -188,10 +192,6 @@
     ],
     [
       "(Torres)",
-      6
-    ],
-    [
-      "(Lovick)",
       6
     ],
     [
