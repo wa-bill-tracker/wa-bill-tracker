@@ -1,26 +1,26 @@
 {
-  "generated": "2026-12-24T19:54:18.520845",
-  "totalBills": 321,
+  "generated": "2026-12-25T08:50:46.634745",
+  "totalBills": 326,
   "byStatus": {
-    "prefiled": 321
+    "prefiled": 326
   },
   "byCommittee": {
-    "Unassigned": 321
+    "Unassigned": 326
   },
   "byPriority": {
-    "medium": 282,
-    "high": 31,
+    "medium": 286,
+    "high": 32,
     "low": 8
   },
   "byTopic": {
     "Tax & Revenue": 27,
-    "General Government": 165,
+    "General Government": 167,
     "Public Safety": 22,
-    "Business": 10,
-    "Healthcare": 22,
+    "Business": 11,
+    "Healthcare": 23,
     "Transportation": 10,
     "Environment": 6,
-    "Education": 34,
+    "Education": 35,
     "Housing": 8,
     "Social Services": 7,
     "Agriculture": 2,
@@ -78,8 +78,8 @@
     "(Bronoske)": 1,
     "(Chase)": 2,
     "(Hackney)": 2,
-    "(Nobles)": 15,
-    "(Pedersen)": 4,
+    "(Nobles)": 16,
+    "(Pedersen)": 5,
     "(Muzzall)": 4,
     "(Hansen)": 3,
     "(Christian)": 7,
@@ -91,7 +91,7 @@
     "(Holy)": 4,
     "(MacEwen)": 3,
     "(Dhingra)": 2,
-    "(Wilson, C.)": 2,
+    "(Wilson, C.)": 3,
     "(Wagoner)": 16,
     "(Short)": 3,
     "(Riccelli)": 5,
@@ -99,7 +99,7 @@
     "(Hunt)": 1,
     "(Liias)": 2,
     "(Kauffman)": 4,
-    "(Stanford)": 1,
+    "(Stanford)": 3,
     "(Lovick)": 7,
     "(Trudeau)": 3,
     "(Orwall)": 7,
@@ -113,24 +113,24 @@
   },
   "byType": {
     "HB": 159,
-    "SB": 153,
+    "SB": 158,
     "JM": 3,
     "JR": 6
   },
   "byAgency": {
     "House": 166,
-    "Senate": 155
+    "Senate": 160
   },
-  "recentlyUpdated": 321,
-  "updatedToday": 13,
+  "recentlyUpdated": 326,
+  "updatedToday": 5,
   "topSponsors": [
     [
-      "(Wagoner)",
+      "(Nobles)",
       16
     ],
     [
-      "(Nobles)",
-      15
+      "(Wagoner)",
+      16
     ],
     [
       "(Leavitt)",
