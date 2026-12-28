@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-28T09:36:55.885295",
-  "totalBills": 326,
+  "generated": "2026-12-28T23:43:33.515051",
+  "totalBills": 333,
   "byStatus": {
-    "prefiled": 326
+    "prefiled": 333
   },
   "byCommittee": {
-    "Unassigned": 326
+    "Unassigned": 333
   },
   "byPriority": {
-    "medium": 286,
-    "high": 32,
-    "low": 8
+    "medium": 290,
+    "high": 34,
+    "low": 9
   },
   "byTopic": {
-    "Tax & Revenue": 27,
-    "General Government": 167,
-    "Public Safety": 22,
+    "Tax & Revenue": 28,
+    "General Government": 171,
+    "Public Safety": 23,
     "Business": 11,
-    "Healthcare": 23,
+    "Healthcare": 24,
     "Transportation": 10,
     "Environment": 6,
     "Education": 35,
@@ -53,7 +53,7 @@
     "(Goodman)": 3,
     "(Harless Felix)": 1,
     "(Dent)": 3,
-    "(Abell)": 2,
+    "(Abell)": 3,
     "(Salahuddin)": 2,
     "(Gregerson)": 1,
     "(Reeves)": 1,
@@ -64,7 +64,7 @@
     "(Fosse)": 1,
     "(Richards)": 2,
     "(Ewing)": 5,
-    "(Shavers)": 4,
+    "(Shavers)": 5,
     "(Kloba)": 3,
     "(Perez, D.)": 1,
     "(Doglio)": 1,
@@ -73,7 +73,7 @@
     "(Knott)": 1,
     "(Fitzgibbon)": 1,
     "(Berg, A.)": 1,
-    "(Jasmin III)": 1,
+    "(Jasmin III)": 2,
     "(Simmons)": 2,
     "(Bronoske)": 1,
     "(Chase)": 2,
@@ -91,7 +91,7 @@
     "(Holy)": 4,
     "(MacEwen)": 3,
     "(Dhingra)": 2,
-    "(Wilson, C.)": 3,
+    "(Wilson, C.)": 6,
     "(Wagoner)": 16,
     "(Short)": 3,
     "(Riccelli)": 5,
@@ -107,22 +107,22 @@
     "(Krishnadasan)": 1,
     "(Ryu)": 2,
     "(Mena)": 5,
-    "(Harris)": 2,
+    "(Harris)": 3,
     "(Wellman)": 5,
     "(Frame)": 3
   },
   "byType": {
-    "HB": 159,
-    "SB": 158,
+    "HB": 162,
+    "SB": 162,
     "JM": 3,
     "JR": 6
   },
   "byAgency": {
-    "House": 166,
-    "Senate": 160
+    "House": 169,
+    "Senate": 164
   },
-  "recentlyUpdated": 326,
-  "updatedToday": 0,
+  "recentlyUpdated": 333,
+  "updatedToday": 7,
   "topSponsors": [
     [
       "(Nobles)",
@@ -197,11 +197,11 @@
       6
     ],
     [
-      "(Berry)",
-      5
+      "(Wilson, C.)",
+      6
     ],
     [
-      "(Zahn)",
+      "(Berry)",
       5
     ]
   ]
