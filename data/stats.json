@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-29T09:21:53.361031",
-  "totalBills": 333,
+  "generated": "2026-12-29T21:08:27.619235",
+  "totalBills": 339,
   "byStatus": {
-    "prefiled": 333
+    "prefiled": 339
   },
   "byCommittee": {
-    "Unassigned": 333
+    "Unassigned": 339
   },
   "byPriority": {
-    "medium": 290,
-    "high": 34,
+    "medium": 294,
+    "high": 36,
     "low": 9
   },
   "byTopic": {
     "Tax & Revenue": 28,
-    "General Government": 171,
-    "Public Safety": 23,
-    "Business": 11,
+    "General Government": 174,
+    "Public Safety": 24,
+    "Business": 12,
     "Healthcare": 24,
-    "Transportation": 10,
+    "Transportation": 11,
     "Environment": 6,
     "Education": 35,
     "Housing": 8,
@@ -39,7 +39,7 @@
     "(Marshall)": 10,
     "(Ortiz-Self)": 7,
     "(Klicker)": 3,
-    "(Zahn)": 5,
+    "(Zahn)": 7,
     "(Peterson)": 6,
     "(Stonier)": 8,
     "(Bergquist)": 1,
@@ -55,12 +55,12 @@
     "(Dent)": 3,
     "(Abell)": 3,
     "(Salahuddin)": 2,
-    "(Gregerson)": 1,
+    "(Gregerson)": 2,
     "(Reeves)": 1,
     "(Duerr)": 2,
     "(Hernandez Greenfield)": 1,
-    "(Parshley)": 7,
-    "(Obras)": 1,
+    "(Parshley)": 8,
+    "(Obras)": 3,
     "(Fosse)": 1,
     "(Richards)": 2,
     "(Ewing)": 5,
@@ -112,17 +112,17 @@
     "(Frame)": 3
   },
   "byType": {
-    "HB": 162,
+    "HB": 168,
     "SB": 162,
     "JM": 3,
     "JR": 6
   },
   "byAgency": {
-    "House": 169,
+    "House": 175,
     "Senate": 164
   },
-  "recentlyUpdated": 333,
-  "updatedToday": 0,
+  "recentlyUpdated": 339,
+  "updatedToday": 6,
   "topSponsors": [
     [
       "(Nobles)",
@@ -153,6 +153,10 @@
       8
     ],
     [
+      "(Parshley)",
+      8
+    ],
+    [
       "(Fortunato)",
       8
     ],
@@ -169,7 +173,7 @@
       7
     ],
     [
-      "(Parshley)",
+      "(Zahn)",
       7
     ],
     [
@@ -199,10 +203,6 @@
     [
       "(Wilson, C.)",
       6
-    ],
-    [
-      "(Berry)",
-      5
     ]
   ]
 }
