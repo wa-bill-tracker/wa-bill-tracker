@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-29T21:08:27.619235",
-  "totalBills": 339,
+  "generated": "2026-12-30T09:11:59.779544",
+  "totalBills": 341,
   "byStatus": {
-    "prefiled": 339
+    "prefiled": 341
   },
   "byCommittee": {
-    "Unassigned": 339
+    "Unassigned": 341
   },
   "byPriority": {
-    "medium": 294,
+    "medium": 296,
     "high": 36,
     "low": 9
   },
   "byTopic": {
-    "Tax & Revenue": 28,
-    "General Government": 174,
+    "Tax & Revenue": 29,
+    "General Government": 175,
     "Public Safety": 24,
     "Business": 12,
     "Healthcare": 24,
@@ -97,8 +97,8 @@
     "(Riccelli)": 5,
     "(Valdez)": 4,
     "(Hunt)": 1,
-    "(Liias)": 2,
-    "(Kauffman)": 4,
+    "(Liias)": 3,
+    "(Kauffman)": 5,
     "(Stanford)": 3,
     "(Lovick)": 7,
     "(Trudeau)": 3,
@@ -113,16 +113,16 @@
   },
   "byType": {
     "HB": 168,
-    "SB": 162,
+    "SB": 164,
     "JM": 3,
     "JR": 6
   },
   "byAgency": {
     "House": 175,
-    "Senate": 164
+    "Senate": 166
   },
-  "recentlyUpdated": 339,
-  "updatedToday": 6,
+  "recentlyUpdated": 341,
+  "updatedToday": 2,
   "topSponsors": [
     [
       "(Nobles)",
