@@ -1,30 +1,30 @@
 {
-  "generated": "2026-12-31T09:11:29.740829",
-  "totalBills": 365,
+  "generated": "2026-12-31T20:52:11.498911",
+  "totalBills": 384,
   "byStatus": {
-    "prefiled": 365
+    "prefiled": 384
   },
   "byCommittee": {
-    "Unassigned": 365
+    "Unassigned": 384
   },
   "byPriority": {
-    "medium": 315,
-    "high": 41,
-    "low": 9
+    "medium": 329,
+    "high": 44,
+    "low": 11
   },
   "byTopic": {
-    "Tax & Revenue": 32,
-    "General Government": 180,
-    "Public Safety": 25,
+    "Tax & Revenue": 35,
+    "General Government": 185,
+    "Public Safety": 26,
     "Business": 15,
-    "Healthcare": 28,
-    "Transportation": 13,
-    "Environment": 7,
-    "Education": 37,
+    "Healthcare": 30,
+    "Transportation": 15,
+    "Environment": 9,
+    "Education": 38,
     "Housing": 9,
-    "Social Services": 8,
+    "Social Services": 9,
     "Agriculture": 2,
-    "Technology": 9
+    "Technology": 11
   },
   "bySponsor": {
     "(Scott, S.)": 3,
@@ -47,7 +47,7 @@
     "(Stearns)": 2,
     "(Rule)": 1,
     "(Taylor)": 1,
-    "(Couture)": 13,
+    "(Couture)": 14,
     "(Pollet)": 3,
     "(Willoughby)": 2,
     "(Goodman)": 4,
@@ -64,23 +64,28 @@
     "(Fosse)": 1,
     "(Richards)": 2,
     "(Ewing)": 5,
-    "(Shavers)": 5,
+    "(Shavers)": 9,
     "(Kloba)": 3,
-    "(Perez, D.)": 2,
+    "(Perez, D.)": 3,
     "(Doglio)": 2,
-    "(Farivar)": 4,
+    "(Farivar)": 5,
     "(Forsythe)": 2,
     "(Knott)": 1,
-    "(Fitzgibbon)": 2,
+    "(Fitzgibbon)": 4,
     "(Berg, A.)": 1,
     "(Jasmin III)": 2,
     "(Simmons)": 2,
-    "(Bronoske)": 1,
+    "(Bronoske)": 2,
     "(Chase)": 2,
-    "(Hackney)": 2,
+    "(Hackney)": 3,
     "(Scott, J.)": 1,
     "(Bernbaum)": 1,
     "(Paul)": 1,
+    "(Penner)": 4,
+    "(Perez, K.)": 1,
+    "(Berg, D.)": 1,
+    "(Tewolde)": 1,
+    "(Ramel)": 1,
     "(Nobles)": 18,
     "(Pedersen)": 5,
     "(Muzzall)": 4,
@@ -116,17 +121,18 @@
     "(Gildon)": 1
   },
   "byType": {
-    "HB": 184,
+    "HB": 201,
     "SB": 172,
     "JM": 3,
-    "JR": 6
+    "JR": 6,
+    "CR": 2
   },
   "byAgency": {
-    "House": 191,
+    "House": 210,
     "Senate": 174
   },
-  "recentlyUpdated": 365,
-  "updatedToday": 8,
+  "recentlyUpdated": 384,
+  "updatedToday": 27,
   "topSponsors": [
     [
       "(Nobles)",
@@ -142,7 +148,7 @@
     ],
     [
       "(Couture)",
-      13
+      14
     ],
     [
       "(Cortes)",
@@ -158,6 +164,10 @@
     ],
     [
       "(Parshley)",
+      9
+    ],
+    [
+      "(Shavers)",
       9
     ],
     [
@@ -202,10 +212,6 @@
     ],
     [
       "(Torres)",
-      6
-    ],
-    [
-      "(Wilson, C.)",
       6
     ]
   ]
