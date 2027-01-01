@@ -1,26 +1,26 @@
 {
-  "generated": "2026-12-31T20:52:11.498911",
-  "totalBills": 384,
+  "generated": "2027-01-01T09:34:31.093247",
+  "totalBills": 388,
   "byStatus": {
-    "prefiled": 384
+    "prefiled": 388
   },
   "byCommittee": {
-    "Unassigned": 384
+    "Unassigned": 388
   },
   "byPriority": {
-    "medium": 329,
+    "medium": 333,
     "high": 44,
     "low": 11
   },
   "byTopic": {
     "Tax & Revenue": 35,
-    "General Government": 185,
+    "General Government": 186,
     "Public Safety": 26,
-    "Business": 15,
+    "Business": 16,
     "Healthcare": 30,
     "Transportation": 15,
     "Environment": 9,
-    "Education": 38,
+    "Education": 40,
     "Housing": 9,
     "Social Services": 9,
     "Agriculture": 2,
@@ -30,7 +30,7 @@
     "(Scott, S.)": 3,
     "(Walsh)": 7,
     "(Leavitt)": 14,
-    "(Cortes)": 11,
+    "(Cortes)": 12,
     "(Abbarno)": 1,
     "(Engell)": 2,
     "(Berry)": 5,
@@ -100,7 +100,7 @@
     "(MacEwen)": 3,
     "(Dhingra)": 2,
     "(Wilson, C.)": 6,
-    "(Wagoner)": 16,
+    "(Wagoner)": 17,
     "(Short)": 3,
     "(Riccelli)": 5,
     "(Valdez)": 5,
@@ -118,21 +118,22 @@
     "(Harris)": 3,
     "(Wellman)": 5,
     "(Frame)": 3,
-    "(Gildon)": 1
+    "(Gildon)": 1,
+    "(King)": 2
   },
   "byType": {
     "HB": 201,
-    "SB": 172,
+    "SB": 175,
     "JM": 3,
-    "JR": 6,
+    "JR": 7,
     "CR": 2
   },
   "byAgency": {
     "House": 210,
-    "Senate": 174
+    "Senate": 178
   },
-  "recentlyUpdated": 384,
-  "updatedToday": 27,
+  "recentlyUpdated": 388,
+  "updatedToday": 4,
   "topSponsors": [
     [
       "(Nobles)",
@@ -140,7 +141,7 @@
     ],
     [
       "(Wagoner)",
-      16
+      17
     ],
     [
       "(Leavitt)",
@@ -152,7 +153,7 @@
     ],
     [
       "(Cortes)",
-      11
+      12
     ],
     [
       "(Marshall)",
