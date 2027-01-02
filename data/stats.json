@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T21:15:27.058204",
+  "generated": "2027-01-02T08:58:38.070793",
   "totalBills": 388,
   "byStatus": {
     "prefiled": 388
@@ -133,7 +133,7 @@
     "Senate": 178
   },
   "recentlyUpdated": 388,
-  "updatedToday": 4,
+  "updatedToday": 0,
   "topSponsors": [
     [
       "(Nobles)",
